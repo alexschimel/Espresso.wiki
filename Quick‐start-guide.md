@@ -1,4 +1,4 @@
-Written for _Espresso_ 1.0.0-alpha.2 (**WRITING IN PROGRESS**)
+(**WRITING IN PROGRESS**)
 
 # Introduction
 
