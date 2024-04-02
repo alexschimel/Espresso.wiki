@@ -2,7 +2,23 @@
 
 # 1. Introduction
 ## 1.1. Formats supported
+
+* Kongsberg .all and .wcd pairs (must be in the same folder)
+* Kongsberg .kmall and .kmwcd pairs (must be in the same folder)
+* Teledyne-Reson .s7k
+
 ## 1.2. Memory/speed limitations
+
+To use _Espresso_, you need to first convert the raw data files, and then load those converted files in the program.
+
+Converted files are saved on your drive, in the same location as your raw data, in a `Coffee_files` folder. There is one subfolder per converted file (or per pair of files). You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the `Coffee_files` folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
+
+Loading converted files in the software takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time.
+
+Conversion takes much longer than loading, so you may find it useful to just convert everything first, when you are not using the software, and then later load whichever files you want to look at.
+
+Last note: as new features are developped for _CoFFee_ and _Espresso_, the format of the converted data (`fData`) may be changed. If there is no more backward compatibility between a new version of _Espresso_ and old converted data, _Espresso_ will no longer recognize converted files as "converted" and you will need to re-convert them.
+
 ## 1.3. User folder
 # 2. Display organization
 ## 2.1. Console
