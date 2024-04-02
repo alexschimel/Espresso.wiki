@@ -13,7 +13,7 @@ To use _Espresso_, you need to first convert the raw data files, and then load t
 
 Converted files are saved on your drive, in the same location as your raw data, in a `Coffee_files` folder. There is one subfolder per converted file (or per pair of files). You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the `Coffee_files` folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
 
-Loading converted files in the software takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time.
+Loading converted files in the software takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time. If you overload the memory, the software will crash.
 
 Conversion takes much longer than loading, so you may find it useful to just convert everything first, when you are not using the software, and then later load whichever files you want to look at.
 
@@ -26,6 +26,30 @@ Last note: as new features are developped for _CoFFee_ and _Espresso_, the forma
 # 3. Menu
 # 3.1. `About` menu
 # 4. `Data files` tab
+
+The main purpose of the `Data files` tab is to convert raw data files and load them in the software.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5ee5ff30-5836-412d-a951-eb18882f052e)
+
+Click on the Folder button in the top-left to select a folder of raw data. The supported raw data files contained in this folder are then listed in the table below. Alternatively, you can manually edit the folder path at the top and press Enter.
+
+Note that folder listing is not recursive, aka the sub-folders are not explored for raw data.
+
+In the list of files:
+* Files in  $\textcolor{gray}{\textsf{normal gray}}$ are not converted yet
+* Files in **$\textcolor{black}{\textsf{bold black}}$** are converted but not loaded
+* Files in **$\textcolor{green}{\textsf{bold green}}$** are converted and loaded
+
+Select files with the mouse's left button. You can use Ctrl-click and Shift-click to select multiples files. Selected files show in blue. 
+
+Click on the `Convert` button to convert selected files that are not converted yet (i.e. showing in gray). Files already converted will be ignored.
+
+Click on the `Re-Convert` button to convert selected files that are not converted yet (i.e. showing in gray) and reconvert selected files that are already converted (i.e. showing in black).
+
+Click on the `Load` button to load selected converted files (i.e. showing in black). Files not already converted (i.e showing in gray) and files already loaded (i.e. showing in green) will be ignored.
+
+Click on the `Convert, Load & Process` button to convert, load and process selected files. This is a one-click solution to allow overnight operation on large amounts of data. Make sure you set your processing options and parameters as desired before clicking on this button.
+
 # 5. `Loaded lines` tab
 # 6. `Data processing` tab
 # 7. `Display` tab
