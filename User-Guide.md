@@ -9,7 +9,7 @@
 
 ## 1.2. Memory/speed limitations
 
-To use _Espresso_, you need to first convert the raw data files, and then load those converted files in the program.
+To use _Espresso_, you need to first convert the raw data files, and then load those converted files in the software.
 
 Converted files are saved on your drive, in the same location as your raw data, in a `Coffee_files` folder. There is one subfolder per converted file (or per pair of files). You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the `Coffee_files` folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
 
