@@ -50,21 +50,7 @@ Then click on the `Load` button to load the selected files.
 
 When the loading is complete, the loaded files now show in the list in bold-font green. 
 
-The loaded lines are displayed on the `Map view` on the right with:
-* The vessel navigation (in light black).
-* The start (circle) and end of line (square).
-* The bottom detections for the currently selected ping (bold black).
-* The range of pings and beams currently selected for water-column stacking (green polygon).
-
-The `WC` tab in the bottom-left was also updated to show the original water-column data (colours) and the bottom detection (in black) for the selected ping.
-
-The `Stacked WC` tab in the bottom-left was also updated to show the stacked original water-column data (colours) and the currently selected ping (vertical dotted black line).
-
-The `Metadata` panel at the bottom shows:
-* The coordinates (in WGS 84) of the mouse pointer.
-* The name of the line currently selected.
-* The UTM projection for the map.
-* The time of the closest ping to the mouse pointer in the line selected.
+The `Map` view, the `WC` view, the `Stacked WC` view, and the bottom panel are all updated with the data just loaded.
  
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/9b95b4e5-a8f9-4ea0-8ae0-6f4d664301ce)
 
