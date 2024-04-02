@@ -52,12 +52,45 @@ Click on the `Convert, Load & Process` button to convert, load and process selec
 
 # 5. `Loaded lines` tab
 
-The main purpose of the `Loaded lines` tab is to select the lines to display or unload.
+The `Loaded lines` tab shows all lines that are currently loaded. From this tab, you can select a line for examination, display/undisplay the lines in the `Map` view, or unload lines.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/48dd870d-d0d5-493c-859d-d1ec15f1a82a)
 
-Click on the Disp.
+## 5.1. Select a line for examination
 
+Left-click on a line in the list to select this line in the `Map` view. The `WC` and `Stacked WC` views will be updated to show data from this selected line. The selected line is highlighted in blue.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5f91e566-0500-4954-9057-b9ce5b577c80)
+
+## 5.2. Display/undisplay lines
+
+Each line in the list can be set to either "display" or "do not display". This status is indicated by the `Disp` checkbox to the right of the line name.
+
+A non-displayed line has the following characteristics in the `Map` view:
+* Its navigation line is greyed out.
+* If processed, its gridded data (echo-integrated water-column data, or bathymetry/backscatter data) does not show.
+* It is not selectable by clicking on their navigation line (but is still selectable from this tab).
+
+In addition, any processing only applies to displayed lines.
+
+When a line is newly loaded, it is automatically set to be displayed. You can then check/uncheck the `Disp` checkbox of lines you wish to display or not display. 
+
+You can use the mouse's right-click on the list to bring up additional options to modify the lines display status:
+* `Display All` 
+* `Display None`
+* `Inverse Display` (display the currently non-displayed lines, and undisplay the currently displayed lines)
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/a4c4a03d-1554-4a94-af8b-659e632f5181)
+
+## 5.3. Unload lines
+
+To unload one or several lines, set their status to "Display", right-click on the list, and choose `Unload Displayed Lines`.
+
+## 5.4. Other
+
+You can highlight one or several lines with the mouse's left-click, then righ-click and choose `Zoom to Highlighted lines` to zoom the `Map` view to those lines.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/d5bf970b-12b9-47f9-b5b9-8d0afb20493b)
 
 # 6. `Data processing` tab
 # 7. `Display` tab
