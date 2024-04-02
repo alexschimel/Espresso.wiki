@@ -61,7 +61,11 @@ The `WC` tab in the bottom-left was also updated to show the original water-colu
 The `Stacked WC` tab in the bottom-left was also updated to show the stacked original water-column data (colours) and the currently selected ping (vertical dotted black line).
 
 The `Metadata` panel at the bottom shows:
-
+* The coordinates (in WGS 84) of the mouse pointer.
+* The name of the line currently selected.
+* The UTM projection for the map.
+* The time of the closest ping to the mouse pointer in the line selected.
+ 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/9b95b4e5-a8f9-4ea0-8ae0-6f4d664301ce)
 
 ## 4. Process lines
