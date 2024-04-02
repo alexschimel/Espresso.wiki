@@ -29,7 +29,7 @@ Last note: as new features are developped for _CoFFee_ and _Espresso_, the forma
 
 The main purpose of the `Data files` tab is to convert raw data files and load them in the software.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/5ee5ff30-5836-412d-a951-eb18882f052e)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/3e64ff84-b1c4-4bcc-8245-3cb4fd0ba5c8)
 
 Click on the Folder button in the top-left to select a folder of raw data. The supported raw data files contained in this folder are then listed in the table below. Alternatively, you can manually edit the folder path at the top and press Enter.
 
@@ -51,6 +51,14 @@ Click on the `Load` button to load selected converted files (i.e. showing in bla
 Click on the `Convert, Load & Process` button to convert, load and process selected files. This is a one-click solution to allow overnight operation on large amounts of data. Make sure you set your processing options and parameters as desired before clicking on this button.
 
 # 5. `Loaded lines` tab
+
+The main purpose of the `Loaded lines` tab is to select the lines to display or unload.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/48dd870d-d0d5-493c-859d-d1ec15f1a82a)
+
+Click on the Disp.
+
+
 # 6. `Data processing` tab
 # 7. `Display` tab
 # 8. `Mosaicking` tab
