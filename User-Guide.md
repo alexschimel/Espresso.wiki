@@ -102,7 +102,7 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3a401c85-29dc-46f5-8dd3-becb8d0e21e6)
 
-# 6.1. `Data processing` options and parameters
+## 6.1. `Data processing` options and parameters
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8fb75f66-784b-4ce4-beb5-fe650126eeed)
 
@@ -183,13 +183,19 @@ Notes:
 
 Notes:
 * Radiometric correction is only has good as the calibration of the level in the raw data files. If the raw data are not calibrated, the absolute levels calculated here will have an offset compared to the expected output.
-* Radiometric corrections can create a step change in the dB level to the point that all data is outside the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view)
+* Radiometric corrections can modify significantly the dB level to the point that all data is outside the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/0231db0c-58df-49cd-9319-97bfa18afa42)  will apply the "slant range signal normalization" algorithm to filter sidelobe artifacts.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/0231db0c-58df-49cd-9319-97bfa18afa42)  will apply the "Slant Range Signal Normalization" algorithm to filter sidelobe artifacts.
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/8d72d441-a2df-43fe-9373-467412872fd0)
 
+Notes:
+* The "Slant Range Signal Normalization" algorithm is described in [this research article](https://doi.org/10.3390/rs12091371).
+* This filter can modify significantly the dB level. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
+
+## 6.2. `Water-column Gridding` options and parameters
 # 7. `Display` tab
 # 8. `Mosaicking` tab
 # 9. `Map` view
