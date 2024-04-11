@@ -106,7 +106,7 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 | Option/Parameter | Description | Effect |
 | --- | --- | --- |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/81fd7d89-ff6e-43fd-ac4c-82b3f0e27983) | Applies light median filter to the bottom detect in each ping. | ![image](https://github.com/alexschimel/Espresso/assets/8197102/6192be94-eaeb-4265-92a7-067c7cfec494) |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/81fd7d89-ff6e-43fd-ac4c-82b3f0e27983) | Applies light median filter to the bottom detect in each ping. | IMAGE |
 | ![image](https://github.com/alexschimel/Espresso/assets/8197102/28aaeb1b-b558-4ff4-8515-ec355c6762ac) | Grid bathymetry and backscatter data at specified resolution in m. Min: `0.1`. Max: `500`). | IMAGE |
 | ![image](https://github.com/alexschimel/Espresso/assets/8197102/82a86948-bdbb-4eb7-82bf-984143c39359) | Mask (remove) data as per parameters in this section. | IMAGE |
 | ![image](https://github.com/alexschimel/Espresso/assets/8197102/d971e1e8-6d88-47b2-92ad-699f582a6894) | Mask data from outer beams beyond specified angle in degrees. Set to `Inf` to conserve all data. Min: `5`. Max: `Inf`. | IMAGE |
