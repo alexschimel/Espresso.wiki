@@ -120,19 +120,23 @@ To display the gridded bathymetry and backscatter after the processing was exect
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/29165da9-cb27-4d8e-b972-4f22a69fec51)  will mask data from outer beams beyond the specified angle in degrees (Min: `5`. Max: `Inf`). Set to `Inf` to ignore this processing option.
 
+This is useful to remove noisy outer beams.
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/934e5d3c-ea61-4bbe-aa96-d78802161c8a)
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/38e7c4f8-fdb3-41f6-8b42-8a9822255f10)  will mask the data closest to sonar within the specified range in m (Min: `0`. Max: `Inf`). Set to `0` to ignore this processing option. 
 
+This is useful to remove near-surface bubbles noise.
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/84ac0b75-b0f5-41c8-bef4-eff11d8d9dff)
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/875f898c-86a0-4b53-ab12-b3873207acc2)  will mask data within a specified range above the estimated bottom echo (Min: `-Inf`. Max: `Inf`). Set to `-Inf` to ignore this processing option.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/875f898c-86a0-4b53-ab12-b3873207acc2)  will mask data within a specified height in meters above the estimated footprint of the bottom echo (Min: `-Inf`. Max: `Inf`). Set to `-Inf` to ignore this processing option.
 
-Set to `0` to mask exactly the bottom echo and the data below it. 
+Set to `0` to mask exactly the estimated footprint of the bottom echo (and the data below it). 
 
-Set to a positive value to mask data ABOVE the bottom echo.
+Set to some positive value to start the mask ABOVE the estimated footprint of the bottom echo. This is useful when the estimated footprint of the bottom echo is not accurate and some of the highly energetic bottom echo still shows with the default value of `0`.
 
-Set to a negative value to mask data BELOW the bottom echo.
+It is technically possible to set to some negative value to start the mask BELOW the estimated footprint of the bottom echo.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/a75bf90c-b2c4-4b86-9869-e23e80cf9e64)
 
