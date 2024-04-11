@@ -199,7 +199,38 @@ Notes:
 
 ## 6.2. `Water-column Gridding` options and parameters
 
+This section contains the options and parameters for vertical echo-integration.
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/2cc608ee-d010-4e91-8601-a82bea04b38f)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/6b2af040-7ccd-4dff-bb2e-a18f043fc683)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/dd9e5145-2db3-4370-83e6-7b6e8c7ad251)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/75b53675-723d-417b-83cf-2d3b40775ba1)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/8ca978a1-40d7-4434-a260-e028a9420db9)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/35d20785-b838-4007-b2d5-11e23b775b21)
+
+---
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/bf278991-bf69-490b-8ef0-d29c3f7bc8d8)
+
 
 # 7. `Display` tab
 # 8. `Mosaicking` tab
