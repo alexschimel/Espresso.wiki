@@ -104,6 +104,8 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 ## 6.1. `Data processing` options and parameters
 
+This section contains all data processing options and parameters, **except** vertical echo-integration. Mostly, this is the place to adjust the water-column data level and mask unwanted parts of the data.
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8fb75f66-784b-4ce4-beb5-fe650126eeed)
 
 ---
@@ -196,6 +198,9 @@ Notes:
 * This filter can modify significantly the dB level. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
 ## 6.2. `Water-column Gridding` options and parameters
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/2cc608ee-d010-4e91-8601-a82bea04b38f)
+
 # 7. `Display` tab
 # 8. `Mosaicking` tab
 # 9. `Map` view
