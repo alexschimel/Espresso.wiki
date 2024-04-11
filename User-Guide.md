@@ -106,16 +106,16 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 | Option/Parameter | Description | Effect |
 | --- | --- | --- |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/81fd7d89-ff6e-43fd-ac4c-82b3f0e27983) | Applies light median filter to the bottom detect in each ping. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/28aaeb1b-b558-4ff4-8515-ec355c6762ac) | Grid bathymetry and backscatter data at specified resolution in m. Min: `0.1`. Max: `500`). | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/82a86948-bdbb-4eb7-82bf-984143c39359) | Mask (remove) data as per parameters in this section. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/d971e1e8-6d88-47b2-92ad-699f582a6894) | Mask data from outer beams beyond specified angle in degrees. Set to `Inf` to conserve all data. Min: `5`. Max: `Inf`. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/78349144-b923-4701-8139-ee4394467602) | Mask data closest to sonar within specified range in m. Set to `0` to conserve all data. Min: `0`. Max: `Inf`. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/c3c6d796-c8d1-4951-98d1-e6fe1caafd1b) | Mask data within a specified range above the estimated bottom echo. Set to `0` to mask exactly the bottom echo and the data below it. Set to a positive value to mask data ABOVE the bottom echo (Max `+Inf`: will mask ALL data). Set to a negative value to mask data BELOW the bottom echo (Min `-Inf`: will CONSERVE all data).  | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/2ac9c30c-5421-4b80-b6f3-929f6b43e273) | Removes pings presenting bad bottom detect in excess of indicated percentage. Low value: aggressively removing pings if has few bad bottom detect (Min: `0`). High value: only removing pings if most bottom detects failed (Max: `100`). | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/6895472b-feeb-467b-8e47-616918147f23) | Removes data beyond range of closest bottom detect return. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/caf98f07-724b-4fa0-9701-a0af5619c616) | Applies radiometric (dB level) correction. | IMAGE |
-| ![image](https://github.com/alexschimel/Espresso/assets/8197102/d9ce73b7-e763-4689-8ea9-45401f9a1c49) | Applies sidelobe artifact filtering algorithm. | IMAGE |
+| IMAGE | Applies light median filter to the bottom detect in each ping. | IMAGE |
+| IMAGE | Grid bathymetry and backscatter data at specified resolution in m. Min: `0.1`. Max: `500`). | IMAGE |
+| IMAGE | Mask (remove) data as per parameters in this section. | IMAGE |
+| IMAGE | Mask data from outer beams beyond specified angle in degrees. Set to `Inf` to conserve all data. Min: `5`. Max: `Inf`. | IMAGE |
+| IMAGE | Mask data closest to sonar within specified range in m. Set to `0` to conserve all data. Min: `0`. Max: `Inf`. | IMAGE |
+| IMAGE | Mask data within a specified range above the estimated bottom echo. Set to `0` to mask exactly the bottom echo and the data below it. Set to a positive value to mask data ABOVE the bottom echo (Max `+Inf`: will mask ALL data). Set to a negative value to mask data BELOW the bottom echo (Min `-Inf`: will CONSERVE all data).  | IMAGE |
+| IMAGE | Removes pings presenting bad bottom detect in excess of indicated percentage. Low value: aggressively removing pings if has few bad bottom detect (Min: `0`). High value: only removing pings if most bottom detects failed (Max: `100`). | IMAGE |
+| IMAGE | Removes data beyond range of closest bottom detect return. | IMAGE |
+| IMAGE | Applies radiometric (dB level) correction. | IMAGE |
+| IMAGE | Applies sidelobe artifact filtering algorithm. | IMAGE |
 
 # 7. `Display` tab
 # 8. `Mosaicking` tab
