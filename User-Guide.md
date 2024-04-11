@@ -104,9 +104,16 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 # 6.1. `Data processing` options and parameters
 
-| Option/Parameter | Description | Effect |
-| --- | --- | --- |
-| IMAGE | Applies light median filter to the bottom detect in each ping. | IMAGE |
+![image](https://github.com/alexschimel/Espresso/assets/8197102/7e5384bc-28d1-4518-ae54-7679801bed2f)  will apply a light median filter to the bottom detect in each ping.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/bd9ed15a-56db-488c-b1eb-9714000fa94e)
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/1d31ad82-230e-4c94-a070-880e9d542db2)  will grid bathymetry and backscatter data at the specified resolution in m. Min: `0.1`. Max: `500`. To display the gridded bathymetry and backscatter after the processing was exectued, select the appropriate `Variable` in the `Displa`y tab, `Map` section. 
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fc5ade7f-17c9-47b8-ba22-5fd8abb12eca)
+
+
+
 | IMAGE | Grid bathymetry and backscatter data at specified resolution in m. Min: `0.1`. Max: `500`). | IMAGE |
 | IMAGE | Mask (remove) data as per parameters in this section. | IMAGE |
 | IMAGE | Mask data from outer beams beyond specified angle in degrees. Set to `Inf` to conserve all data. Min: `5`. Max: `Inf`. | IMAGE |
