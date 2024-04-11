@@ -106,21 +106,27 @@ You can get help about any processing option or parameter by hovering the mouse 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7e5384bc-28d1-4518-ae54-7679801bed2f)  will apply a light median filter to the bottom detect in each ping.
 
+It is useful to have a smooth bottom detect before masking or gridding data relative to the bottom detect. 
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd9ed15a-56db-488c-b1eb-9714000fa94e)
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/1d31ad82-230e-4c94-a070-880e9d542db2)  will grid bathymetry and backscatter data at the specified resolution in m. Min: `0.1`. Max: `500`. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/1d31ad82-230e-4c94-a070-880e9d542db2)  will grid bathymetry and backscatter data at the specified resolution in meters. Min: `0.1`. Max: `500`. 
 
 To display the gridded bathymetry and backscatter after the processing was exectued, select the appropriate `Variable` in the `Display` tab, `Map` section. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fc5ade7f-17c9-47b8-ba22-5fd8abb12eca)
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/12b52f5d-4b15-4c91-abe4-3e9d18edb348)  will mask (remove) data as per parameters set in this section.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/12b52f5d-4b15-4c91-abe4-3e9d18edb348)  will mask (remove) data as per the parameters in _italics_ in this section.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/29165da9-cb27-4d8e-b972-4f22a69fec51)  will mask data from outer beams beyond the specified angle in degrees. Min: `5`. Max: `Inf`. Set to `Inf` to ignore this processing option.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/29165da9-cb27-4d8e-b972-4f22a69fec51)  will mask data from outer beams beyond the specified angle in degrees (Min: `5`. Max: `Inf`). Set to `Inf` to ignore this processing option.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/38e7c4f8-fdb3-41f6-8b42-8a9822255f10)  will mask the data closest to sonar within the specified range in m. Min: `0`. Max: `Inf`. Set to `0` to ignore this processing option. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/934e5d3c-ea61-4bbe-aa96-d78802161c8a)
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/875f898c-86a0-4b53-ab12-b3873207acc2)  will mask data within a specified range above the estimated bottom echo. Min: `-Inf`. Max: `Inf`. Set to `-Inf` to ignore this processing option.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/38e7c4f8-fdb3-41f6-8b42-8a9822255f10)  will mask the data closest to sonar within the specified range in m (Min: `0`. Max: `Inf`). Set to `0` to ignore this processing option. 
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/84ac0b75-b0f5-41c8-bef4-eff11d8d9dff)
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/875f898c-86a0-4b53-ab12-b3873207acc2)  will mask data within a specified range above the estimated bottom echo (Min: `-Inf`. Max: `Inf`). Set to `-Inf` to ignore this processing option.
 
 Set to `0` to mask exactly the bottom echo and the data below it. 
 
@@ -128,7 +134,10 @@ Set to a positive value to mask data ABOVE the bottom echo.
 
 Set to a negative value to mask data BELOW the bottom echo.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/836db53f-96dd-4471-84ab-57f556044b43)  will remove "bad pings", that is, pings with a percentage of invalid soundings in excess of the specified percentage. Min: `0`. Max: `100`. Set to `100` to ignore this processing option.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/a75bf90c-b2c4-4b86-9869-e23e80cf9e64)
+
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/836db53f-96dd-4471-84ab-57f556044b43)  will remove "bad pings", that is, pings with a percentage of invalid soundings in excess of the specified percentage (Min: `0`. Max: `100`). Set to `100` to ignore this processing option.
 
 Low value: aggressively removing pings if has few bad bottom detect. 
 
