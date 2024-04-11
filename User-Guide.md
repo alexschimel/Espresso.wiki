@@ -111,6 +111,8 @@ You can get help about any processing option or parameter by hovering the mouse 
 Notes:
 * It is useful to have a smooth bottom detect before masking or gridding data relative to the bottom detect. 
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/1d31ad82-230e-4c94-a070-880e9d542db2)  will grid bathymetry and backscatter data at the specified resolution in meters. Min: `0.1`. Max: `500`. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fc5ade7f-17c9-47b8-ba22-5fd8abb12eca)
@@ -120,6 +122,8 @@ Notes:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/12b52f5d-4b15-4c91-abe4-3e9d18edb348)  will mask (remove) data as per the parameters in _italics_ in this section.
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/29165da9-cb27-4d8e-b972-4f22a69fec51)  will mask data from outer beams beyond the specified angle in degrees (Min: `5`. Max: `Inf`). Set to `Inf` to ignore this processing option.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/934e5d3c-ea61-4bbe-aa96-d78802161c8a)
@@ -127,12 +131,16 @@ Notes:
 Notes:
 * This is useful to remove noisy outer beams.
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/38e7c4f8-fdb3-41f6-8b42-8a9822255f10)  will mask the data closest to sonar within the specified range in m (Min: `0`. Max: `Inf`). Set to `0` to ignore this processing option. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/84ac0b75-b0f5-41c8-bef4-eff11d8d9dff)
 
 Notes:
 * This is useful to remove near-surface bubbles noise.
+
+---
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/875f898c-86a0-4b53-ab12-b3873207acc2)  will mask data within a specified height in meters above the estimated footprint of the bottom echo (Min: `-Inf`. Max: `Inf`). Set to `-Inf` to ignore this processing option.
 
@@ -143,6 +151,8 @@ Notes:
 * Set to some positive value to start the mask ABOVE the estimated footprint of the bottom echo. This is useful when the estimated footprint of the bottom echo is not accurate and some of the highly energetic bottom echo still shows with the default value of `0`.
 It is technically possible to set to some negative value to start the mask BELOW the estimated footprint of the bottom echo.
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/836db53f-96dd-4471-84ab-57f556044b43)  will remove "bad pings", that is, pings with a percentage of invalid soundings in excess of the specified percentage (Min: `0`. Max: `100`). Set to `100` to ignore this processing option.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/c596e533-0ba1-4afd-ba1d-14661f77f6ff)  will remove data beyond the "minimum slant range" (that is, the range of the closest bottom detect, which is usually the start of noisy water-column data).
@@ -151,9 +161,14 @@ Notes:
 * Set a high value (closer to `100`) for a **light** filtering that only removes the worst pings with a large proportion of invalid soundings.
 * Set a low value (closer to `0`) for an **aggressive** filtering that removes pings with even just a small proportion of invalid soundings. Note that it is frequent for outer beams to have some invalid soundings, so you could set a value so low that all pings would be removed. 
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level.
 
+---
+
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/0231db0c-58df-49cd-9319-97bfa18afa42)  will apply the "slant range signal normalization" algorithm to filter sidelobe artifacts.
+
 
 # 7. `Display` tab
 # 8. `Mosaicking` tab
