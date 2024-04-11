@@ -177,7 +177,13 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS).
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fc9f28e7-2afb-462f-9057-aa3812c35253)
+
+Notes:
+* Radiometric correction is only has good as the calibration of the level in the raw data files. If the raw data are not calibrated, the absolute levels calculated here will have an offset compared to the expected output.
+* Radiometric corrections can create a step change in the dB level to the point that all data is outside the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view)
 
 ---
 
