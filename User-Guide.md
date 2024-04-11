@@ -93,6 +93,30 @@ You can highlight one or several lines with the mouse's left-click, then righ-cl
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/d5bf970b-12b9-47f9-b5b9-8d0afb20493b)
 
 # 6. `Data processing` tab
+
+The `Data processing` tab allows processing the data for the lines currently loaded and [displayed](#52-displayundisplay-lines). Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing.
+
+Processing options are organized into two sections, `Data processing` and `Water-column Gridding`. Check/uncheck the box at the top of either section to include/ignore that entire section when executing the processing.
+
+You can get help about any processing option or parameter by hovering the mouse pointer over the desired option text or parameter field.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/3a401c85-29dc-46f5-8dd3-becb8d0e21e6)
+
+# 6.1. `Data processing` options and parameters
+
+| Option/Parameter | Description | Effect |
+| --- | --- | --- |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/81fd7d89-ff6e-43fd-ac4c-82b3f0e27983) | Applies light median filter to the bottom detect in each ping. | ![image](https://github.com/alexschimel/Espresso/assets/8197102/4df0a54c-65c1-4432-9e60-6a5b594f124d) |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/28aaeb1b-b558-4ff4-8515-ec355c6762ac) | Grid bathymetry and backscatter data at specified resolution in m. Min: `0.1`. Max: `500`). | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/82a86948-bdbb-4eb7-82bf-984143c39359) | Mask (remove) data as per parameters in this section. | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/d971e1e8-6d88-47b2-92ad-699f582a6894) | Mask data from outer beams beyond specified angle in degrees. Set to `Inf` to conserve all data. Min: `5`. Max: `Inf`. | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/78349144-b923-4701-8139-ee4394467602) | Mask data closest to sonar within specified range in m. Set to `0` to conserve all data. Min: `0`. Max: `Inf`. | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/c3c6d796-c8d1-4951-98d1-e6fe1caafd1b) | Mask data within a specified range above the estimated bottom echo. Set to `0` to mask exactly the bottom echo and the data below it. Set to a positive value to mask data ABOVE the bottom echo (Max `+Inf`: will mask ALL data). Set to a negative value to mask data BELOW the bottom echo (Min `-Inf`: will CONSERVE all data).  | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/2ac9c30c-5421-4b80-b6f3-929f6b43e273) | description | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/6895472b-feeb-467b-8e47-616918147f23) | description | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/caf98f07-724b-4fa0-9701-a0af5619c616) | description | IMAGE |
+| ![image](https://github.com/alexschimel/Espresso/assets/8197102/d9ce73b7-e763-4689-8ea9-45401f9a1c49) | description | IMAGE |
+
 # 7. `Display` tab
 # 8. `Mosaicking` tab
 # 9. `Map` view
