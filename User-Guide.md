@@ -237,22 +237,21 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/5ef2566a-3d99-4331-91cb-9ac2917812cf)  will create a single grid, limiting the data used depending on their vertical location. The vertical-limiting parameters are defined relative to the vertical reference set above. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5ef2566a-3d99-4331-91cb-9ac2917812cf)  will create a single Easting-Northing grid of echo-integrated data, with parameters to limit the data to incorporate depending on their vertical location. The vertical-limiting parameters are defined relative to the vertical reference set above. 
 
 For example :
-* ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/b8c9ad6b-9987-4245-a1b0-b4aa3f9ec315)  will only grid data that have a depth of between 10 and 20 m below the sonar.
-* ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/7f0f9065-09c4-40b6-a6bd-4520e91aae62)  will only grid data within 1 m in height above the bottom.
-* ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/35334508-cd61-4a5c-9fc0-d130dc3a09ff)  will grid all data **except** data within 5 m in depth from the sonar.
+* ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/b8c9ad6b-9987-4245-a1b0-b4aa3f9ec315)  will create a grid only from the data located at a depth of between 10 and 20 m below the sonar.
+* ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/7f0f9065-09c4-40b6-a6bd-4520e91aae62)  will create a grid only from the data located within 1 m in height above the bottom.
+* ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/35334508-cd61-4a5c-9fc0-d130dc3a09ff)  will create a grid from all data **except** that located within 5 m in depth from the sonar.
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/65e5bf1e-d94c-494c-8a79-a9667e81f387)  will create a set of several grids with the defined vertical thickness. These grids are also defined relative to the vertical reference set above. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/65e5bf1e-d94c-494c-8a79-a9667e81f387)  will create **several** Easting-Northing grids of echo-integrated data, layered in the vertical dimension, each of them with the parameterized vertical thickness. These grids are also defined relative to the vertical reference set above. 
 
 For example :
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3caa6fe0-475a-450c-b102-9506858821d5)  will create sonar-referenced grids for each 1m interval in depth below sonar (that is, 0–1m, 1–2m, 2–3m, and so on until the deepest data has been reached).
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/cfdc76a8-caff-4143-8f72-be2d2a258d9c)  will create bottom-referenced grids for each 5m interval in height above bottom (that is, 0–5m, 5–10m, 10–15m, and so on until the highest data has been reached).
-
 
 # 7. `Display` tab
 # 8. `Mosaicking` tab
