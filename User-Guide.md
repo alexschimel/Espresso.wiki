@@ -270,7 +270,8 @@ In the top-right corner of the `Map` view are buttons to switch the mouse pointe
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd485780-6e16-4309-88bb-d6ee42cec70e)
 
-* In Normal mode:
+### 9.2.1 In Normal mode
+
   * Left-click anywhere **on the navigation line** to change the active ping to the click location.
   * Left-click-and-hold **on the active ping**, move the pointer, and release, to change the active ping and the WC vertical indicator to the release location.
   * Left-click-and-hold **anywhere else**, and move the pointer, to pan around the `Map` view.
@@ -279,12 +280,20 @@ In the top-right corner of the `Map` view are buttons to switch the mouse pointe
 Notes: 
   * When changing the active ping (by any method), if the new active ping is **outside** the range of pings currently selected for water-column stacking (green polygon), then this range has to be updated and the water-column stacking has to be recalculated. This recalculation implies a lag in view update. To reduce this lag, change to an active ping **within** the range of pings currently selected for water-column stacking (green polygon), or reduce the range of pings (in the `Display` tab, `Water Column` section, `Pings` field) to reduce the stacking recomputation time.
 
-* In Geo-picking mode:
-  * Right-click anywhere on the `Map` view, `WC` view, or `Stacked WC` view to create a new point feature.
-  * On the `Map` view, left-click anywhere to start a new polygon feature. Then right-click to cancel or left-click to add a new vertex. Add more vertices with more further left-clicks. Complete the polygon either with a right-click (no last vertex added) or a double-left-click (one last vertex added).
-  * On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
+### 9.2.2 In Geo-picking mode
+
+On the `Map` view:
+* Right-click anywhere to create a new point feature.
+* Left-click anywhere to start a new polygon feature, then... 
+  * Right-click to cancel or left-click to add a new vertex, then...
+  * Add more vertices with more further left-clicks, then...
+  * Complete the polygon either with a right-click (no last vertex added) or a double-left-click (one last vertex added).
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/5232c46e-643d-473c-acab-b9fb6b66c743)
+
+On the `WC` or `Stacked WC` views:
+* Right-click anywhere to create a new point feature.
+* On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/5e6782d8-799d-4bd2-ad1e-81432be0faed)
 
