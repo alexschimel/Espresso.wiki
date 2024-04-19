@@ -301,7 +301,8 @@ On the `Map` view:
 
 On the `WC` or `Stacked WC` views:
 * Right-click anywhere to create a new point feature.
-* On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
+* On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature, then....
+  * Move the pointer and release to complete the feature.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/5e6782d8-799d-4bd2-ad1e-81432be0faed)
 
