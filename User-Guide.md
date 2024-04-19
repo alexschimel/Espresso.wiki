@@ -265,6 +265,25 @@ The loaded lines are displayed on the `Map` view with:
 * The range of pings and beams currently selected for water-column stacking (green polygon).
 
 ## 9.2. Interaction modes
+
+In the top-right corner of the `Map` view are buttons to switch the mouse pointer interaction between Normal mode (Arrow-shaped pointer) and Geo-picking mode (cross-shaped pointer):
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/bd485780-6e16-4309-88bb-d6ee42cec70e)
+
+* In Normal mode:
+  * Left-click anywhere **on the navigation line** to change the active ping to the click location.
+  * Left-click-and-hold **on the active ping**, move the pointer, and release, to change the active ping and the WC vertical indicator to the release location.
+  * Left-click-and-hold **anywhere else**, and move the pointer, to pan around the `Map` view.
+  * Press the Up or Down arrows on the keyboard to move the active ping by one ping forward or backward along the line.
+
+Notes: 
+  * When changing the active ping (by any method), if the new active ping is **outside** the range of pings currently selected for water-column stacking (green polygon), then this range has to be updated and the water-column stacking has to be recalculated. This recalculation implies a lag in view update. To reduce this lag, change to an active ping **within** the range of pings currently selected for water-column stacking (green polygon), or reduce the range of pings (in the `Display` tab, `Water Column` section, `Pings` field) to reduce the stacking recomputation time.
+
+* In Geo-picking mode:
+  * Right-click anywhere on the `Map` view, `WC` view, or `Stacked WC` view to create a new point feature.
+  * On the `Map` view, left-click anywhere to start a new polygon feature. Add new vertices with a left-click, and add a last vertex that completes the polygon with a double-left click.
+  * On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
+
 # 10. `WC` view
 
 The `WC` views shows data for the selected ping in the `Map` view. Data showed are:
