@@ -1,1 +1,1 @@
-Valid as of 15 April 2024 (Espresso [v1.0.0](https://github.com/alexschimel/Espresso/releases/tag/v1.0.0)). Contact [the authors](https://github.com/alexschimel/Espresso?tab=readme-ov-file#authors) if something is inaccurate or does not work.
+Valid as of 19 April 2024 (Espresso [v1.0.0](https://github.com/alexschimel/Espresso/releases/tag/v1.0.0)). Contact [the authors](https://github.com/alexschimel/Espresso?tab=readme-ov-file#authors) if something is inaccurate or does not work.
