@@ -281,11 +281,12 @@ Notes:
 
 * In Geo-picking mode:
   * Right-click anywhere on the `Map` view, `WC` view, or `Stacked WC` view to create a new point feature.
-  * On the `Map` view, left-click anywhere to start a new polygon feature. Add new vertices with a left-click, and add a last vertex that completes the polygon with a double-left click.
+  * On the `Map` view, left-click anywhere to start a new polygon feature. Then right-click to cancel or left-click to add a new vertex. Add more vertices with more further left-clicks. Complete the polygon either with a right-click (no last vertex added) or a double-left-click (one last vertex added).
   * On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/5232c46e-643d-473c-acab-b9fb6b66c743)
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5e6782d8-799d-4bd2-ad1e-81432be0faed)
 
 # 10. `WC` view
 
