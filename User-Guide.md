@@ -22,6 +22,9 @@ Last note: as new features are developped for _CoFFee_ and _Espresso_, the forma
 ## 1.3. User folder
 # 2. Display organization
 ## 2.1. Console
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/2e716d36-1468-420f-b9f2-29a0faa233e6)
+
 ## 2.2. Main window
 # 3. Menu
 # 3.1. `About` menu
@@ -254,8 +257,16 @@ For example :
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/cfdc76a8-caff-4143-8f72-be2d2a258d9c)  will create bottom-referenced grids for each 5m interval in height above bottom (that is, 0–5m, 5–10m, 10–15m, and so on until the highest data has been reached).
 
 # 7. `Display` tab
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/d702cbc9-02b5-4077-be50-020b8392bf19)
+
 # 8. `Mosaicking` tab
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/d80dfe5a-533a-4958-bb2b-ecc0ce5c5e68)
+
 # 9. `Map` view
+
+
 ## 9.1. Data displayed
 
 The loaded lines are displayed on the `Map` view with:
@@ -314,6 +325,8 @@ The `WC` views shows data for the selected ping in the `Map` view. Data showed a
 * The location of the mouse pointer when released on the `Map` view (vertical dotted black line).
 * Features (to complete) 
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/401ee4f3-9f4f-4898-97cd-a2c37b490f07)
+
 # 11. `Stacked WC` view
 
 The `Stacked WC` views shows data for the selected stack in the `Map` view. Data showed are:
@@ -321,7 +334,12 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 * The location of the selected ping (vertical dotted black line). 
 * Features (to complete) 
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fde5d33f-0ad1-4dee-88d3-4a237400c19e)
+
 # 12. `Feature List` tab
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/b641c67a-a11e-42c1-9540-d3315b9e5de9)
+
 # 13. Bottom panel
 
 The bottom panel shows:
@@ -329,3 +347,5 @@ The bottom panel shows:
 * The name of the line currently selected.
 * The UTM projection for the map.
 * The time of the closest ping to the mouse pointer in the line selected.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/6801476c-2db3-47fc-bec9-9733fc920875)
