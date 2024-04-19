@@ -268,7 +268,7 @@ The loaded lines are displayed on the `Map` view with:
 
 There are two modes of user interaction with the views:
 * _Normal mode_ is used to modify the views (pan, change pings, etc.).
-* `Geo-picking mode` is used to create new features. 
+* _Geo-picking mode_ is used to create new features. 
 
 Switch interaction modes with the two buttons in the top-right corner of the `Map` view:
 
