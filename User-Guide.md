@@ -266,7 +266,7 @@ The loaded lines are displayed on the `Map` view with:
 
 ## 9.2. Interaction modes
 
-In the top-right corner of the `Map` view are buttons to switch the mouse pointer interaction between Normal mode (Arrow-shaped pointer) and Geo-picking mode (cross-shaped pointer):
+In the top-right corner of the `Map` view are buttons to switch the mouse pointer interaction between Normal mode (Arrow-shaped pointer) and Geo-picking mode (Cross-shaped pointer):
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd485780-6e16-4309-88bb-d6ee42cec70e)
 
@@ -283,6 +283,9 @@ Notes:
   * Right-click anywhere on the `Map` view, `WC` view, or `Stacked WC` view to create a new point feature.
   * On the `Map` view, left-click anywhere to start a new polygon feature. Add new vertices with a left-click, and add a last vertex that completes the polygon with a double-left click.
   * On the `WC` view or the `Stacked WC` view, left-click-and-hold anywhere to start a new rectangle (polygon) feature. Move the pointer and release to complete the feature.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5232c46e-643d-473c-acab-b9fb6b66c743)
+
 
 # 10. `WC` view
 
