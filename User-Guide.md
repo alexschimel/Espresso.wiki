@@ -266,9 +266,17 @@ The loaded lines are displayed on the `Map` view with:
 
 ## 9.2. Interaction modes
 
-In the top-right corner of the `Map` view are buttons to switch the mouse pointer interaction between Normal mode (Arrow-shaped pointer) and Geo-picking mode (Cross-shaped pointer):
+There are two modes of user interaction with the views:
+* _Normal mode_ is used to modify the views (pan, change pings, etc.).
+* `Geo-picking mode` is used to create new features. 
+
+Switch interaction modes with the two buttons in the top-right corner of the `Map` view:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd485780-6e16-4309-88bb-d6ee42cec70e)
+
+Which mode is currently active is indicated:
+* By which button is highlighted (blue).
+* By the shape of the pointer: Normal mode has an Arrow-shaped pointer, while Geo-picking mode has a Cross-shaped pointer.
 
 ### 9.2.1 In Normal mode
 
