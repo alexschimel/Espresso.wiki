@@ -28,6 +28,9 @@ Last note: as new features are developped for _CoFFee_ and _Espresso_, the forma
 ## 2.2. Main window
 # 3. Menu
 # 3.1. `About` menu
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/ac350804-857e-4419-bd34-9f1886c714e8)
+
 # 4. `Data files` tab
 
 The main purpose of the `Data files` tab is to convert raw data files and load them in the software.
@@ -266,16 +269,9 @@ For example :
 
 # 9. `Map` view
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/90d37e6f-4ba8-4c78-8452-d148c021879c)
 
-## 9.1. Data displayed
-
-The loaded lines are displayed on the `Map` view with:
-* The vessel navigation (in light black).
-* The start (circle) and end of line (square).
-* The bottom detections for the currently selected ping (bold black).
-* The range of pings and beams currently selected for water-column stacking (green polygon).
-
-## 9.2. Interaction modes
+## 9.1. Interaction modes
 
 There are two modes of user interaction with the views:
 * _Normal mode_ is used to modify the views (pan, change pings, etc.).
@@ -289,7 +285,7 @@ Which mode is currently active is indicated:
 * By which button is highlighted (blue).
 * By the shape of the pointer: Normal mode has an Arrow-shaped pointer, while Geo-picking mode has a Cross-shaped pointer.
 
-### 9.2.1 In Normal mode
+### 9.1.1 In Normal mode
 
   * Left-click anywhere **on the navigation line** to change the active ping to the click location.
   * Left-click-and-hold **on the active ping**, move the pointer, and release, to change the active ping and the WC vertical indicator to the release location.
@@ -299,7 +295,7 @@ Which mode is currently active is indicated:
 Notes: 
   * When changing the active ping (by any method), if the new active ping is **outside** the range of pings currently selected for water-column stacking (green polygon), then this range has to be updated and the water-column stacking has to be recalculated. This recalculation implies a lag in view update. To reduce this lag, change to an active ping **within** the range of pings currently selected for water-column stacking (green polygon), or reduce the range of pings (in the `Display` tab, `Water Column` section, `Pings` field) to reduce the stacking recomputation time.
 
-### 9.2.2 In Geo-picking mode
+### 9.1.2 In Geo-picking mode
 
 On the `Map` view:
 * Right-click anywhere to create a new point feature.
