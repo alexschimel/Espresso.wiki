@@ -285,7 +285,7 @@ Which mode is currently active is indicated:
 * By which button is highlighted (blue).
 * By the shape of the pointer: Normal mode has an Arrow-shaped pointer, while Geo-picking mode has a Cross-shaped pointer.
 
-### 9.1.1 In Normal mode
+### 9.1.1 User interactions in Normal mode
 
   * Left-click anywhere **on the navigation line** to change the active ping to the click location.
   * Left-click-and-hold **on the active ping**, move the pointer, and release, to change the active ping and the WC vertical indicator to the release location.
@@ -295,7 +295,7 @@ Which mode is currently active is indicated:
 Notes: 
   * When changing the active ping (by any method), if the new active ping is **outside** the range of pings currently selected for water-column stacking (green polygon), then this range has to be updated and the water-column stacking has to be recalculated. This recalculation implies a lag in view update. To reduce this lag, change to an active ping **within** the range of pings currently selected for water-column stacking (green polygon), or reduce the range of pings (in the `Display` tab, `Water Column` section, `Pings` field) to reduce the stacking recomputation time.
 
-### 9.1.2 In Geo-picking mode
+### 9.1.2 User interactions in Geo-picking mode
 
 On the `Map` view:
 * Right-click anywhere to create a new point feature.
