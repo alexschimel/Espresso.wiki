@@ -128,12 +128,13 @@ For any of those options to apply, the box at the top of this section must be ch
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/7e5384bc-28d1-4518-ae54-7679801bed2f)  will apply a light median filter to the bottom detect in each ping.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/7e5384bc-28d1-4518-ae54-7679801bed2f)  will apply a light filtering to the bottom detections in the entire line.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd9ed15a-56db-488c-b1eb-9714000fa94e)
 
 Notes:
 * It is useful to have a smooth bottom detect before masking or gridding data relative to the bottom detect. 
+* The current bottom filtering algorithm is a 7x7 median filter operating in pings and beams. For the bottom detect in beam B of ping P, it takes the median value of the 49 bottom detects in the 7 beams B-3 to B+3, in the 7 pings P-3 to P+3.
 
 ---
 
@@ -142,7 +143,7 @@ Notes:
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fc5ade7f-17c9-47b8-ba22-5fd8abb12eca)
 
 Notes:
-* To display the gridded bathymetry and backscatter after the processing was exectued, select the appropriate `Variable` in the `Display` tab, `Map` section. 
+* To display the gridded bathymetry and backscatter after the processing was executed, select the appropriate `Variable` in the `Display` tab, `Map` section. 
 
 ---
 
