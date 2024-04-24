@@ -37,6 +37,8 @@ The main purpose of the `Data files` tab is to convert raw data files and load t
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3e64ff84-b1c4-4bcc-8245-3cb4fd0ba5c8)
 
+## 4.1. Usage
+
 Click on the Folder button in the top-left to select a folder of raw data. The supported raw data files contained in this folder are then listed in the table below. Alternatively, you can manually edit the folder path at the top and press Enter.
 
 Note that folder listing is not recursive, aka the sub-folders are not explored for raw data.
@@ -55,6 +57,14 @@ Click on the `Re-Convert` button to convert selected files that are not converte
 Click on the `Load` button to load selected converted files (i.e. showing in black). Files not already converted (i.e showing in gray) and files already loaded (i.e. showing in green) will be ignored.
 
 Click on the `Convert, Load & Process` button to convert, load and process selected files. This is a one-click solution to allow overnight operation on large amounts of data. Make sure you set your processing options and parameters as desired before clicking on this button.
+
+## 4.2. About conversion
+
+Native multibeam data are encoded in proprietary (usually, binary) formats, which the manufacturer usually describes in a versioned document. _Espresso_ uses [_CoFFee_](https://github.com/alexschimel/CoFFee) functions to convert these original data into its own, MATLAB-friendly format, called `fData`. You can find more information about how the conversion works, how it is implemented, and what is the `fData` format in the section "1. Converting raw data" of [the _CoFFee_ wiki](https://github.com/alexschimel/CoFFee/wiki). 
+
+If you want even more information on conversion, you can look at the code of the relevant _CoFFee_ functions. All conversion code in _CoFFee_ is in [this folder](https://github.com/alexschimel/CoFFee/tree/master/read_data_files).
+
+Converted files are saved on your drive, in the same location as your raw data, in a `Coffee_files` folder. There is one subfolder per converted file (or per pair of files). This may take a lot of space eventually if you convert a lot of data, but you can simply delete the `Coffee_files` folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
 
 # 5. `Loaded lines` tab
 
