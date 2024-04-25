@@ -345,7 +345,72 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 
 # 12. `Feature List` tab
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/b641c67a-a11e-42c1-9540-d3315b9e5de9)
+The `Feature List` tab is where you can view, edit, and export the point and polygon features you have geo-picked.
+
+Every completed feature (point of polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/2dd0af11-a764-4430-8077-60692c49dffb)
+
+## 12.1 Select features
+
+You can select any feature by left-clicking on it, or select several using the Ctrl + Left click or Shift + Left click commands. Selected features are highlighted in blue in the `Feature List` tab and showing in red in the `Map` view. 
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/aa680db6-6d65-4283-807b-2dc55eb39ba4)
+
+## 12.2 Delete features
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/1f1a8bdd-3f7e-4cb1-ba73-15b5b0f76be1)
+
+## 12.3 Feature properties
+
+Features have the following properties, showing as columns in the `Feature List` tab:
+* `ID`: Unique ID number given at creation. This field cannot be edited. 
+* `Class`: The class of the feature, among several categorical options.
+* `Description`: Free text field.
+* `Type`: Point or polygon. This field cannot be edited. 
+* `Min depth` and `Max depth`: Depth boundaries of the feature.
+
+You can left-click on the desired editable property of the desired feature to edit it. 
+
+## 12.4 Feature class
+
+The classes available by default are:
+
+| Name | Description |
+| --- | ---|
+| unidentified | Default class upon feature creation |
+| Man-made - Cray pot/float | |
+| Man-made - Shipwreck | |
+|Man-made - Pipeline | |
+|Hard pinnacles" | |
+|Biomass/fish | |
+|Turbulence / air bubbles | |
+|Kelp - short|less than 1m above seafloor |
+|Kelp - tall|more than 1m above seafloor |
+|Kelp - mixed sizes | |
+|Seeps - Solitary (a) | |
+|Seeps - Field of seeps (b)|6 to 8 seeps well-spaced and distinct |
+|Seeps - Field of seeps (b, extreme)|as above, extreme example |
+|Seeps - Seep Field (c)|multiple seeps, individually indistinct |
+|Seeps - Seep Field (c, extreme)|as above, but with few primary seeps |
+|Seeps - Dominant seep (Class 1)|strong signature, persistent through MORE than two-thirds of the water-column |
+|Seeps - Minor seep (Class 2)|strong signature, persistent through LESS than two-thirds of the water-column |
+|Seeps - Dominant diffuse seep (Class 3)|diffuse signature, persistent through MORE than two-thirds of the water-column |
+|Seeps - Minor diffuse seep (Class 4)|diffuse signature, persistent through LESS than two-thirds of the water-column |
+
+This list of class is defined in a text file in JSON format located in the user folder and called `feature_classes.json`. 
+
+You can modify this file to create your own set of classes. Make sure your list is in a similar JSON format as the original. If you want to revert to the original list of classes, you can delete this file, and `Espresso` will re-create the original file the next time it launches.
+
+## 12.5 Import features
+
+Right-click anywhere the table and choose `Import Lat/Long as Point Feature(s)` to allow importing features from a csv file. The software will accept series of coordinates in a csv file with columns "Lat" and "Long" for WGS 84 Latitude and Longitude coordinates, respectively.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/7d4b31d5-1c76-4eb0-9dca-7d11f419a3f6)
+
+## 12.6 Exporting features
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/1b83233d-2172-478b-8087-19153b63bdbd)
 
 # 13. Bottom panel
 
