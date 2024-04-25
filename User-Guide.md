@@ -377,13 +377,16 @@ Select the features you want to delete, then righ-click and choose `Delete Selec
 ## 12.3 Feature properties
 
 Features have the following properties, showing as columns in the `Feature List` tab:
-* `ID`: Unique ID number given at creation. This field cannot be edited. This property is in the label of the features displayed in the views. 
-* `Class`: The class of the feature, among several categorical options. This property is in the label of the features displayed in the views. 
-* `Description`: Free text field. If it is completed, this property is in the label of the features displayed in the views. 
+* `ID`: Unique ID number given at creation. This field cannot be edited.
+* `Class`: The class of the feature, among several categorical options.
+* `Description`: Free text field.
 * `Type`: Point or polygon. This field cannot be edited. 
 * `Min depth` and `Max depth`: Depth boundaries of the feature.
 
 You can left-click on the desired editable property of the desired feature to edit it. 
+
+Note: 
+* A feature's `ID` and `Class` (and `Description`, if one exists) are included in the label of that feature displayed in the `Map`, `WC`, and `Stacked WC` views.  
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/b6fa4671-3612-4ee5-b4c0-27682080d4bd)
 
