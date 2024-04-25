@@ -360,7 +360,7 @@ Every completed feature (point, or polygon) immediately shows as a separate line
 
 ## 12.1 Select features
 
-You can select any feature by left-clicking on the corresponding row in the tab. Selected features are highlighted in blue in the `Feature List` tab and are displayed in red in the `Map` view. 
+You can select any feature by left-clicking on the corresponding row in the tab. Selected features are highlighted in blue in the `Feature List` tab and are displayed in red in the `Map`, `WC`, and `Stacked WC` views. 
 
 You can select several features using the Ctrl/Left-click or Shift/Left-click commands. 
 
