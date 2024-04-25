@@ -434,9 +434,9 @@ When a feature is geo-picked on the `WC` and `Stacked WC` views, the correspondi
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/10ba3294-b320-4a93-b32c-0442677b4c41)
 
-## 12.6 Import features
+## 12.6 Importing features
 
-Right-click anywhere in the table and choose `Import Lat/Long as Point Feature(s)` to allow importing features from a csv file. The software will accept series of coordinates in a csv file with columns "Lat" and "Long" for WGS 84 Latitude and Longitude coordinates, respectively.
+Right-click anywhere in the table and choose `Import Lat/Long as Point Feature(s)` to allow importing point features from a csv file. The software will accept series of coordinates in a csv file with columns "Lat" and "Long" for WGS 84 Latitude and Longitude coordinates, respectively. Other columns will be ignored (I think?).
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7d4b31d5-1c76-4eb0-9dca-7d11f419a3f6)
 
