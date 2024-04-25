@@ -345,15 +345,17 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 
 # 12. `Feature List` tab
 
-The `Feature List` tab is where you can view, edit, and export the properties of the point and polygon features you have geo-picked.
+The `Feature List` tab is where you can view the list of point or polygon features you have imported or geo-picked, and their properties. From here, you can improt or export features, or edit their properties.
 
-Every completed feature (point of polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
+Every completed feature (point, or polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/e842025e-ad2f-43d6-b8e1-f4a19a8d81ae)
 
 ## 12.1 Select features
 
-You can select any feature by left-clicking on it, or select several using the Ctrl + Left click or Shift + Left click commands. Selected features are highlighted in blue in the `Feature List` tab and showing in red in the `Map` view. 
+You can select any feature by left-clicking on the corresponding row in the tab. You can select several features using the Ctrl/Left-click or Shift/Left-click commands. 
+
+Selected features are highlighted in blue in the `Feature List` tab and showing in red in the `Map` view. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/e3b04b1c-60b9-4db2-8f09-e988f3054179)
 
