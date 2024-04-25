@@ -345,21 +345,25 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 
 # 12. `Feature List` tab
 
-The `Feature List` tab is where you can view, edit, and export the point and polygon features you have geo-picked.
+The `Feature List` tab is where you can view, edit, and export the properties of the point and polygon features you have geo-picked.
 
 Every completed feature (point of polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/2dd0af11-a764-4430-8077-60692c49dffb)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/e842025e-ad2f-43d6-b8e1-f4a19a8d81ae)
 
 ## 12.1 Select features
 
 You can select any feature by left-clicking on it, or select several using the Ctrl + Left click or Shift + Left click commands. Selected features are highlighted in blue in the `Feature List` tab and showing in red in the `Map` view. 
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/aa680db6-6d65-4283-807b-2dc55eb39ba4)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/e3b04b1c-60b9-4db2-8f09-e988f3054179)
 
 ## 12.2 Delete features
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/1f1a8bdd-3f7e-4cb1-ba73-15b5b0f76be1)
+Select features to delete then righ-click and choose `Delete Selected FEature(s)` to delete the selected features.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/0815f344-8a1b-429c-b6aa-8031205bc477)
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/c2944cb5-058f-483c-899a-199675dcf137)
 
 ## 12.3 Feature properties
 
@@ -372,7 +376,9 @@ Features have the following properties, showing as columns in the `Feature List`
 
 You can left-click on the desired editable property of the desired feature to edit it. 
 
-## 12.4 Feature class
+![image](https://github.com/alexschimel/Espresso/assets/8197102/b6fa4671-3612-4ee5-b4c0-27682080d4bd)
+
+## 12.4 About feature class
 
 The classes available by default are:
 
@@ -401,6 +407,15 @@ The classes available by default are:
 This list of class is defined in a text file in JSON format located in the user folder and called `feature_classes.json`. 
 
 You can modify this file to create your own set of classes. Make sure your list is in a similar JSON format as the original. If you want to revert to the original list of classes, you can delete this file, and `Espresso` will re-create the original file the next time it launches.
+
+## 12.5 About feature min and max depth
+
+Editing the `Min depth` and `Max depth` properties of a feature modifies the feature's depth location in the `WC` and `Stacked WC` views:
+* A point feature is located at the average depth between `Min depth` and `Max depth`
+* A polygon feature, which shows in those views as a rectangle, has its bottom and top depth updated to reflect those values:
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/34a433ef-f7f4-4724-bb4d-d2619a6837a2)
+
 
 ## 12.5 Import features
 
