@@ -437,21 +437,30 @@ Right-click anywhere the table and choose `Import Lat/Long as Point Feature(s)` 
 
 ## 12.6 Exporting features
 
-Select the features you want to export, then righ-click and choose `Export Selected Feature(s)` to export them.
+Select the features you want to export, then righ-click and choose `Export Selected Feature(s)` to export them:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/d325c0e8-eed9-4b44-b413-deb9c1f4d891)
 
-You will then be prompted for a folder where to export the features. The default export folder is in the _Espresso_ user folder. 
+You will then be prompted for a folder where to export the features. The default export folder is in the _Espresso_ user folder:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/81af9039-8294-40cc-a8ab-b2f545bf9b0b)
 
-Each feature is exported as an individual point or polygon shapefile.
-
-A csv file is also created listing 
-
-![image](https://github.com/alexschimel/Espresso/assets/8197102/fe66324d-f6d6-4421-899a-9117f4ca9614)
+Each feature is exported as an individual point or polygon shapefile, in the specified export folder:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/db26de43-336f-4d79-a437-0d89e5d33dae)
+
+A csv file is also created, containing the properties for each feature exported. Additional features include:
+* `Lat` and `Lon`: Coordinates (WGS 84) of the feature. For a point, this is the exact location of the feature. For a polygon, this is the average location of the vertices composing the feature.
+* `Zone`: UTM zone.
+* `Files`: Raw data file(s) overlapping the feature location.
+* `PingStart` and `PingEnd`: Start and end pings of the feature in the overlapping raw data file(s). For a point feature, ping start and ping end are equal.
+* `BottomDepth`: Bottom depth at the vertical of the feature location (or average location for a polygon) in the overlapping raw data file(s).
+* `DateTimeStart` and `DateTimeEnd`: Date and time corresponding to the start and end pings in the raw data file(s).
+
+Note that if the feature overlaps several files, then all overlapping files are listed in `Files`, separated by a semicolon. Multiple values, separated by a semicolon, are then also provided for `PingStart`, `PingEnd`, `BottomDepth`, `DateTimeStart` and `DateTimeEnd`, that is, one for each file in the same order as the files listed in `Files`.
+
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fe66324d-f6d6-4421-899a-9117f4ca9614)
 
 # 13. Bottom panel
 
