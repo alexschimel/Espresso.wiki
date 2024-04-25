@@ -328,8 +328,8 @@ Notes:
 * A completed point feature shows as a black star. 
 * A completed polygon feature shows as a black polygon with transparent gray background.
 * A completed polygon feature shows as a rectangle in the `WC` and `Stacked WC` views, since these represent cross-sections of the polygon. 
-* Completed features come with a label composed of the feature's ID number and Class. If a Description is later added to the feature, this description will also be displayed in the label in parentheses. See the section of the `Feature List` tab for more information about these properties of features.
-* Features selected in the the `Feature List` tab become red in the `Map` view. 
+* Completed features come with a label composed of the feature's `ID` number and `Class`. If a `Description` is later added to the feature, this description will also be displayed in the label in parentheses. See the section of the `Feature List` tab for more information about these properties of features.
+* Features selected in the the `Feature List` tab become red in the views. 
 
 # 10. `WC` view
 
@@ -377,9 +377,9 @@ Select the features you want to delete, then righ-click and choose `Delete Selec
 ## 12.3 Feature properties
 
 Features have the following properties, showing as columns in the `Feature List` tab:
-* `ID`: Unique ID number given at creation. This field cannot be edited. 
-* `Class`: The class of the feature, among several categorical options.
-* `Description`: Free text field.
+* `ID`: Unique ID number given at creation. This field cannot be edited. This property is in the label of the features displayed in the views. 
+* `Class`: The class of the feature, among several categorical options. This property is in the label of the features displayed in the views. 
+* `Description`: Free text field. If it is completed, this property is in the label of the features displayed in the views. 
 * `Type`: Point or polygon. This field cannot be edited. 
 * `Min depth` and `Max depth`: Depth boundaries of the feature.
 
