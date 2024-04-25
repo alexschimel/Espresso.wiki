@@ -354,7 +354,7 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 
 The `Feature List` tab is where you can view the list of point or polygon features you have imported or geo-picked, and their properties. From here, you can import or export features, or edit their properties.
 
-Every completed feature (point, or polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
+Every completed feature (point, or polygon) immediately shows as a separate line in the `Feature List` tab, with default or empty property values.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/e842025e-ad2f-43d6-b8e1-f4a19a8d81ae)
 
@@ -378,10 +378,10 @@ Select the features you want to delete, then righ-click and choose `Delete Selec
 
 Features have the following properties, showing as columns in the `Feature List` tab:
 * `ID`: Unique ID number given at creation. This field cannot be edited.
-* `Class`: The class of the feature, among several categorical options.
-* `Description`: Free text field.
+* `Class`: The class of the feature, among several categorical options. Default to the first value in the list.
+* `Description`: Free text field. Empty by default
 * `Type`: Point or polygon. This field cannot be edited. 
-* `Min depth` and `Max depth`: Depth boundaries of the feature.
+* `Min depth` and `Max depth`: Depth boundaries of the feature. Defined if the feature was geo-picked in the `WC` and `Stacked WC` views, or default to 0 and 10 000, respectively, if the feature was geo-picked in the `Map` view. 
 
 You can left-click on the desired editable property of the desired feature to edit it. 
 
@@ -428,33 +428,35 @@ If you want to revert to the original list of classes, you can simply delete thi
 
 The `Min depth` and `Max depth` properties of a feature are reflected in the feature's vertical position in the `WC` and `Stacked WC` views:
 * A point feature is located at the average depth between `Min depth` and `Max depth`.
-* A polygon feature, which shows in those views as a rectangle, has its bottom edge at `Min depth` and its top edge at `Max depth`.
+* A polygon feature, which shows in those views as a rectangle, has its top edge at `Min depth` and its bottom edge at `Max depth`.
 
-When a feature is geo-picked on the `WC` and `Stacked WC` views, the corresponding `Min depth` and `Max depth` values are set. But for a feature geo-picked on the `Map` view, the default values of 0 and 10 000, respectively, are recorded.
+When a feature is geo-picked on the `WC` and `Stacked WC` views, the corresponding `Min depth` and `Max depth` values are set automatically. But a feature geo-picked on the `Map` view does not have depth information, so the default values of 0 and 10 000, respectively, are recorded. You can later edit those values manually, and the locations of the features on the `WC` and `Stacked WC` views will be updated.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/10ba3294-b320-4a93-b32c-0442677b4c41)
 
 ## 12.5 Import features
 
-Right-click anywhere the table and choose `Import Lat/Long as Point Feature(s)` to allow importing features from a csv file. The software will accept series of coordinates in a csv file with columns "Lat" and "Long" for WGS 84 Latitude and Longitude coordinates, respectively.
+Right-click anywhere in the table and choose `Import Lat/Long as Point Feature(s)` to allow importing features from a csv file. The software will accept series of coordinates in a csv file with columns "Lat" and "Long" for WGS 84 Latitude and Longitude coordinates, respectively.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7d4b31d5-1c76-4eb0-9dca-7d11f419a3f6)
 
 ## 12.6 Exporting features
 
-Select the features you want to export, then righ-click and choose `Export Selected Feature(s)` to export them:
+Select the feature(s) you want to export, then righ-click and choose `Export Selected Feature(s)` to export them:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/d325c0e8-eed9-4b44-b413-deb9c1f4d891)
 
-You will then be prompted for a folder where to export the features. The default export folder is in the _Espresso_ user folder:
+You will then be prompted for a folder where to export the feature(s). The default folder is the `export` subfolder in the _Espresso_ user folder:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/81af9039-8294-40cc-a8ab-b2f545bf9b0b)
 
-Each feature is exported as an individual point or polygon shapefile, in the specified export folder:
+Each feature is exported as an individual point or polygon shapefile:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/db26de43-336f-4d79-a437-0d89e5d33dae)
 
-A csv file is also created, containing the properties for each feature exported. Additional features include:
+A time-tagged csv file is also created, containing the properties for each feature exported. 
+
+It also includes the following additional properties, for each feature exported:
 * `Lat` and `Lon`: Coordinates (WGS 84) of the feature. For a point, this is the exact location of the feature. For a polygon, this is the average location of the vertices composing the feature.
 * `Zone`: UTM zone.
 * `Files`: Raw data file(s) overlapping the feature location.
