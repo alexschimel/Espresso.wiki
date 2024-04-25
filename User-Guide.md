@@ -324,6 +324,13 @@ On the `WC` or `Stacked WC` views:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/5e6782d8-799d-4bd2-ad1e-81432be0faed)
 
+Notes:
+* A completed point feature shows as a black star. 
+* A completed polygon feature shows as a black polygon with transparent gray background.
+* A completed polygon feature shows as a rectangle in the `WC` and `Stacked WC` views, since these represent cross-sections of the polygon. 
+* Completed features come with a label composed of the feature's ID number and Class. If a Description is later added to the feature, this description will also be displayed in the label in parentheses. See the section of the `Feature List` tab for more information about these properties of features.
+* Features selected in the the `Feature List` tab become red in the `Map` view. 
+
 # 10. `WC` view
 
 The `WC` views shows data for the selected ping in the `Map` view. Data showed are:
@@ -355,13 +362,13 @@ Every completed feature (point, or polygon) immediately shows as a separate line
 
 You can select any feature by left-clicking on the corresponding row in the tab. You can select several features using the Ctrl/Left-click or Shift/Left-click commands. 
 
-Selected features are highlighted in blue in the `Feature List` tab and showing in red in the `Map` view. 
+Selected features are highlighted in blue in the `Feature List` tab and are displayed in red in the `Map` view. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/e3b04b1c-60b9-4db2-8f09-e988f3054179)
 
 ## 12.2 Delete features
 
-Select features to delete then righ-click and choose `Delete Selected FEature(s)` to delete the selected features.
+Select the features you want to delete, then righ-click and choose `Delete Selected Feature(s)` to delete them.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/0815f344-8a1b-429c-b6aa-8031205bc477)
 
