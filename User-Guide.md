@@ -360,9 +360,9 @@ Every completed feature (point, or polygon) immediately shows as a separate line
 
 ## 12.1 Select features
 
-You can select any feature by left-clicking on the corresponding row in the tab. You can select several features using the Ctrl/Left-click or Shift/Left-click commands. 
+You can select any feature by left-clicking on the corresponding row in the tab. Selected features are highlighted in blue in the `Feature List` tab and are displayed in red in the `Map` view. 
 
-Selected features are highlighted in blue in the `Feature List` tab and are displayed in red in the `Map` view. 
+You can select several features using the Ctrl/Left-click or Shift/Left-click commands. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/e3b04b1c-60b9-4db2-8f09-e988f3054179)
 
