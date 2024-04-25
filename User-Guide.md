@@ -397,7 +397,7 @@ The classes available by default are:
 | Man-made - Cray pot/float | |
 | Man-made - Shipwreck | |
 |Man-made - Pipeline | |
-|Hard pinnacles" | |
+|Hard pinnacles | |
 |Biomass/fish | |
 |Turbulence / air bubbles | |
 |Kelp - short|less than 1m above seafloor |
@@ -437,7 +437,21 @@ Right-click anywhere the table and choose `Import Lat/Long as Point Feature(s)` 
 
 ## 12.6 Exporting features
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/1b83233d-2172-478b-8087-19153b63bdbd)
+Select the features you want to export, then righ-click and choose `Export Selected Feature(s)` to export them.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/d325c0e8-eed9-4b44-b413-deb9c1f4d891)
+
+You will then be prompted for a folder where to export the features. The default export folder is in the _Espresso_ user folder. 
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/81af9039-8294-40cc-a8ab-b2f545bf9b0b)
+
+Each feature is exported as an individual point or polygon shapefile.
+
+A csv file is also created listing 
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fe66324d-f6d6-4421-899a-9117f4ca9614)
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/db26de43-336f-4d79-a437-0d89e5d33dae)
 
 # 13. Bottom panel
 
