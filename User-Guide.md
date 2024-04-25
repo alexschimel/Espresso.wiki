@@ -390,7 +390,7 @@ Note:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/b6fa4671-3612-4ee5-b4c0-27682080d4bd)
 
-## 12.4 Default feature classes and how to edit them
+## 12.4 Default feature classes, and how to edit them
 
 The classes available by default are:
 
@@ -426,9 +426,11 @@ If you want to revert to the original list of classes, you can simply delete thi
 
 ## 12.5 About feature min and max depth
 
-Editing the `Min depth` and `Max depth` properties of a feature modifies the feature's depth location in the `WC` and `Stacked WC` views:
-* A point feature is located at the average depth between `Min depth` and `Max depth`. To set the feature as an exact depth, just set a same values to the min and max properties.
-* A polygon feature, which shows in those views as a rectangle, has its bottom and top depth updated to reflect those values:
+The `Min depth` and `Max depth` properties of a feature are reflected in the feature's vertical position in the `WC` and `Stacked WC` views:
+* A point feature is located at the average depth between `Min depth` and `Max depth`.
+* A polygon feature, which shows in those views as a rectangle, has its bottom edge at `Min depth` and its top edge at `Max depth`.
+
+When a feature is geo-picked on the `WC` and `Stacked WC` views, the corresponding `Min depth` and `Max depth` values are set. But for a feature geo-picked on the `Map` view, the default values of 0 and 10 000, respectively, are recorded.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/10ba3294-b320-4a93-b32c-0442677b4c41)
 
