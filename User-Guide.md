@@ -352,7 +352,7 @@ The `Stacked WC` views shows data for the selected stack in the `Map` view. Data
 
 # 12. `Feature List` tab
 
-The `Feature List` tab is where you can view the list of point or polygon features you have imported or geo-picked, and their properties. From here, you can improt or export features, or edit their properties.
+The `Feature List` tab is where you can view the list of point or polygon features you have imported or geo-picked, and their properties. From here, you can import or export features, or edit their properties.
 
 Every completed feature (point, or polygon) immediately shows as a separate line in the `Feature List` tab, with default property values.
 
@@ -457,10 +457,9 @@ A csv file is also created, containing the properties for each feature exported.
 * `BottomDepth`: Bottom depth at the vertical of the feature location (or average location for a polygon) in the overlapping raw data file(s).
 * `DateTimeStart` and `DateTimeEnd`: Date and time corresponding to the start and end pings in the raw data file(s).
 
-Note that if the feature overlaps several files, then all overlapping files are listed in `Files`, separated by a semicolon. Multiple values, separated by a semicolon, are then also provided for `PingStart`, `PingEnd`, `BottomDepth`, `DateTimeStart` and `DateTimeEnd`, that is, one for each file in the same order as the files listed in `Files`.
-
-
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fe66324d-f6d6-4421-899a-9117f4ca9614)
+
+Note that if the feature overlaps several files, then all overlapping files are listed in `Files`, separated by a semicolon. Multiple values, separated by a semicolon, are then also provided for `PingStart`, `PingEnd`, `BottomDepth`, `DateTimeStart` and `DateTimeEnd`, that is, one for each file in the same order as the files listed in `Files`.
 
 # 13. Bottom panel
 
