@@ -387,7 +387,7 @@ You can left-click on the desired editable property of the desired feature to ed
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/b6fa4671-3612-4ee5-b4c0-27682080d4bd)
 
-## 12.4 About feature class
+## 12.4 Default feature classes and how to edit them
 
 The classes available by default are:
 
@@ -415,7 +415,11 @@ The classes available by default are:
 
 This list of class is defined in a text file in JSON format located in the user folder and called `feature_classes.json`. 
 
-You can modify this file to create your own set of classes. Make sure your list is in a similar JSON format as the original. If you want to revert to the original list of classes, you can delete this file, and `Espresso` will re-create the original file the next time it launches.
+You can modify this file to create your own set of classes. But you need to make sure that:
+* _Espresso_ is not running, with no features remaining from the last open _Espresso_ session, before you modify this file. 
+* Your list is in a similar JSON format as the original. 
+
+If you want to revert to the original list of classes, you can simply delete this file. `Espresso` will re-create the original file the next time it launches.
 
 ## 12.5 About feature min and max depth
 
@@ -423,8 +427,7 @@ Editing the `Min depth` and `Max depth` properties of a feature modifies the fea
 * A point feature is located at the average depth between `Min depth` and `Max depth`
 * A polygon feature, which shows in those views as a rectangle, has its bottom and top depth updated to reflect those values:
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/34a433ef-f7f4-4724-bb4d-d2619a6837a2)
-
+![image](https://github.com/alexschimel/Espresso/assets/8197102/a450e17d-398f-4ed7-b41d-89cd9ae0fc9d)
 
 ## 12.5 Import features
 
