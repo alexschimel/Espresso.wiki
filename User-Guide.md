@@ -424,10 +424,10 @@ If you want to revert to the original list of classes, you can simply delete thi
 ## 12.5 About feature min and max depth
 
 Editing the `Min depth` and `Max depth` properties of a feature modifies the feature's depth location in the `WC` and `Stacked WC` views:
-* A point feature is located at the average depth between `Min depth` and `Max depth`
+* A point feature is located at the average depth between `Min depth` and `Max depth`. To set the feature as an exact depth, just set a same values to the min and max properties.
 * A polygon feature, which shows in those views as a rectangle, has its bottom and top depth updated to reflect those values:
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/a450e17d-398f-4ed7-b41d-89cd9ae0fc9d)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/10ba3294-b320-4a93-b32c-0442677b4c41)
 
 ## 12.5 Import features
 
