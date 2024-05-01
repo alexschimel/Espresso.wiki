@@ -146,25 +146,25 @@ This section contains the data processing options and parameters to prepare the 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fcdb6669-6252-4092-9eb4-c4fd45bd7359)
 
-For any of those options to apply, the box at the top of this section must be checked.
+For a processing step to be applied, click the corresponding checkbox and inform the parameter(s), if any. Remember that `Data Processing` checkbox at the top of this section must also be checked for this part of the processing to be included.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8fb75f66-784b-4ce4-beb5-fe650126eeed)
 
-There are also two additional processing options that can be applied from here:
+There are also two additional processing options that can be applied from this section:
 * Bottom detection filtering 
 * Bathymetry and backscatter data gridding.
 
----
+### 6.1.1 Filter bottom detection
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7e5384bc-28d1-4518-ae54-7679801bed2f)  will apply a light filtering to the bottom detections in the entire line.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd9ed15a-56db-488c-b1eb-9714000fa94e)
 
 Notes:
-* It is recommended to smooth the bottom detect with this option, before masking or gridding data relative to the bottom detect. 
-* The current bottom filtering algorithm is a 7x7 median filter operating in pings and beams. For the bottom detect in beam B of ping P, it takes the median value of the 49 bottom detects in the 7 beams B-3 to B+3, in the 7 pings P-3 to P+3.
+* It is recommended to use this step to smooth the bottom detect, if you intend to mask the bottom echo or create bottom-referenced grids. 
+* The current bottom filtering algorithm is a 7x7 median filter operating in pings and beams. Aka, for the bottom detect in beam B of ping P, it takes the median value of the 49 bottom detects in the 7 beams B-3 to B+3, in the 7 pings P-3 to P+3. Bottom detects on the edges uses correspondingly less data.
 
----
+### 6.1.2 Grid bathymetry and backscatter
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/1d31ad82-230e-4c94-a070-880e9d542db2)  will grid bathymetry and backscatter data at the specified resolution in meters (Min: `0.1`. Max: `500`). 
 
@@ -173,7 +173,7 @@ Notes:
 Notes:
 * To display the gridded bathymetry and backscatter after the processing was executed, select the appropriate `Variable` in the `Display` tab, `Map` section. 
 
----
+### 6.1.3 Masking
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/12b52f5d-4b15-4c91-abe4-3e9d18edb348)  will mask (remove) data as per the parameters in _italics_ in this section.
 
@@ -233,8 +233,7 @@ In summary:
 Notes:
 * This is useful as the minimum slant range is the range at which the noisiest part of the water-column data starts.
 
-
----
+### 6.1.4 Radionmetric correction
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS).
 
@@ -244,7 +243,7 @@ Notes:
 * Radiometric correction is only has good as the calibration of the level in the raw data files. If the raw data are not calibrated, the absolute levels calculated here will have an offset compared to the expected output.
 * Radiometric corrections can modify significantly the dB level to the point that all data is outside the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
----
+### 6.1.5 Sidelobe artefacts filtering
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/0231db0c-58df-49cd-9319-97bfa18afa42)  will apply the "Slant Range Signal Normalization" algorithm to filter sidelobe artifacts.
 
