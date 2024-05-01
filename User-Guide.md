@@ -243,11 +243,13 @@ Notes:
 
 ## 6.2. `Water-column Gridding` options and parameters
 
-This section contains the options and parameters for water-column data gridding, that is, vertical echo-integration.
-
-The box at the top of this section must be check to run this processing step.
+You can grid (i.e. vertically echo-integrate) the processed water-column data with the options and parameters set in this section. Make sure the box at the top of this section is checked for this processing step to run when clicking the `Process lines` button.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/2cc608ee-d010-4e91-8601-a82bea04b38f)
+
+The options for gridding are the following.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/d2bd3ff8-66b1-4395-8c14-8b2d02795101)
 
 ---
 
@@ -259,15 +261,21 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/dd9e5145-2db3-4370-83e6-7b6e8c7ad251)  defines the vertical reference of the water-column grid(s): `Sonar`, or `Bottom`. Sonar-referenced grids consider the data's vertical position as "depth below sonar". Bottom-referenced grids consider the data's vertical position as "height above the bottom".
+![image](https://github.com/alexschimel/Espresso/assets/8197102/dd9e5145-2db3-4370-83e6-7b6e8c7ad251)  defines the vertical reference of the water-column grid(s): `Sonar`, or `Bottom`. 
+* **Sonar-referenced** gridding considers the data's vertical position in reference to the water surface (actually, the sonar's depth). Use this option if you are concerned with gridding the data based on their depth, irrespective of their distance to the bottom.   
+* **Bottom-referenced** gridding considers the data's vertical position in reference to the detected bottom. Use this option if you are concerned with gridding the data based on their heihgt above the bottom, irrespective of their depth.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/a5eeef54-9387-4183-a58c-8389d5142b42)
 
 Notes: 
-* Bottom-referenced gridding takes longer than Sonar-referenced gridding. 
-* If the entire water-column is considered in the gridding, the values in a Bottom-reference grid and a Sonar-referenced grid will be same.
+* Bottom-referenced gridding takes longer than Sonar-referenced gridding (because the software needs to calculate each sample's height above the bottom).
+* If you want to consider the totality of the water-column data in the gridding (minus what was already masked), then the values in a Bottom-reference grid and a Sonar-referenced grid will be same. So use Sonar-referenced gridding since it's faster.
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Use `1` and `1` for the gridding to consider all data available. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation means taking 1 every N values.
+
+Use `1` and `1` for the gridding to consider all data available. 
 
 Notes:
 * High decimation factors result in faster gridding but holes in fine-resolution grids. So typically, you want to decimate data if processing large files, large sets of files, or wanting to produce large grids with coarse resolution. Use low (or no) decimation if processing small files, small sets of files, or wanting to produce small grids with fine resolution.
@@ -286,6 +294,8 @@ For example :
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/7f0f9065-09c4-40b6-a6bd-4520e91aae62)  will create a grid only from the data located within 1 m in height above the bottom.
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/35334508-cd61-4a5c-9fc0-d130dc3a09ff)  will create a grid from all data **except** that located within 5 m in depth from the sonar.
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/3858cda0-6ca3-47f8-904f-67beb4a72690)
+
 ---
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/65e5bf1e-d94c-494c-8a79-a9667e81f387)  will create **several** Easting-Northing grids of echo-integrated data, layered in the vertical dimension, each of them with the parameterized vertical thickness. These grids are also defined relative to the vertical reference set above. 
@@ -294,6 +304,8 @@ For example :
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3caa6fe0-475a-450c-b102-9506858821d5)  will create sonar-referenced grids for each 1m interval in depth below sonar (that is, 0–1m, 1–2m, 2–3m, and so on until the deepest data has been reached).
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/cfdc76a8-caff-4143-8f72-be2d2a258d9c)  will create bottom-referenced grids for each 5m interval in height above bottom (that is, 0–5m, 5–10m, 10–15m, and so on until the highest data has been reached).
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/8d2fa488-6302-4ec0-95e4-f5ba829d7b7c)
 
 # 7. `Display` tab
 
