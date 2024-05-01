@@ -243,7 +243,11 @@ Notes:
 
 ## 6.2. `Water-column Gridding` options and parameters
 
-You can grid (i.e. vertically echo-integrate) the processed water-column data with the options and parameters set in this section. Make sure the box at the top of this section is checked for this processing step to run when clicking the `Process lines` button.
+This section contains the data processing options and parameters to grid the water-column data (i.e. vertical echo-integration).
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cb83a62b-ec9c-4996-a88e-da9f945e920d)
+
+You can grid the water-column data with the options and parameters set in this section. Make sure the box at the top of this section is checked for this processing step to run when clicking the `Process lines` button.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/2cc608ee-d010-4e91-8601-a82bea04b38f)
 
