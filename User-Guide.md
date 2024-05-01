@@ -276,11 +276,11 @@ Notes:
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation by a factor of `N` means we're conserving only 1 value every `N` values, and discarding the others. This is used to speed up processing.
 
-Use `1` and `1` for the gridding to consider all data available. 
+Use a value of `1` to NOT decimate data.
 
 Notes:
-* High decimation factors result in faster gridding but holes in fine-resolution grids. So typically, you want to decimate data if processing large files, large sets of files, or wanting to produce large grids with coarse resolution. Use low (or no) decimation if processing small files, small sets of files, or wanting to produce small grids with fine resolution.
-* Water-column data has typically many more samples per beam than beams per ping, so decimate preferably in samples rather than in beams.  
+* Higher decimation factors result in faster gridding but an increasing number of holes in fine-resolution grids. So typically, you want to decimate data if processing large files, large sets of files, or wanting to produce large grids with coarse resolution. Conversely, use low (or no) decimation if processing small files, small sets of files, or wanting to produce small grids with fine resolution.
+* Water-column data has typically many more samples per beam than beams per ping, so decimate preferably in samples rather than in beams.
 
 ---
 
@@ -288,7 +288,7 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/5ef2566a-3d99-4331-91cb-9ac2917812cf)  will create a single Easting-Northing grid of echo-integrated data, with parameters to limit the data to incorporate depending on their vertical location. The vertical-limiting parameters are defined relative to the vertical reference set above. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/5ef2566a-3d99-4331-91cb-9ac2917812cf)  will create **one** Easting-Northing grid of echo-integrated data, with parameters to limit the data to incorporate depending on their vertical location. The vertical-limiting parameters are defined relative to the vertical reference set above. 
 
 For example :
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/f8f7b2c8-4d17-4289-8913-b19e5ed3b4fc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/b8c9ad6b-9987-4245-a1b0-b4aa3f9ec315)  will create a grid only from the data located at a depth of between 10 and 20 m below the sonar.
