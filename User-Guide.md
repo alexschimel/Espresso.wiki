@@ -237,13 +237,14 @@ Notes:
 
 ### 6.1.4 Radiometric correction
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS). See [Maclennan et al. 2002](https://doi.org/10.1006/jmsc.2001.1158) for definitions of these acoustic properties. 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS).
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fc9f28e7-2afb-462f-9057-aa3812c35253)
 
 Notes:
-* Radiometric correction is only has good as the calibration of the level in the raw data files. If the raw data are not calibrated, the absolute levels calculated here will have an offset compared to the expected output.
-* Radiometric corrections can modify significantly the dB level to the point that all data is outside the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
+* See [Maclennan et al. 2002](https://doi.org/10.1006/jmsc.2001.1158) for definitions of these acoustic properties.
+* Radiometric corrections are implemented to the best of our knowledge, but most information necessary to retrieve the absolute levels are missing from the raw data. As a result, the levels outputted here will have a constant offset compared to a level obtained from calibration.
+* Radiometric corrections can modify significantly the dB level to the point that all data is outside the extent of the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
 ### 6.1.5 Sidelobe artefacts filtering
 
