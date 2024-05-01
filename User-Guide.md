@@ -138,6 +138,8 @@ Notes:
 
 * You can get help about any processing option or parameter by hovering the mouse pointer over the desired option text or parameter field.
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/de986bbf-d665-455b-acbe-656056df7794)
+
 ## 6.1. `Data processing` options and parameters
 
 This section contains the data processing options and parameters to prepare the data before it is to be gridded. In sequence, the water-column data can be 1) masked, then 2) radiometrically corrected, and finally 3) filtered.
