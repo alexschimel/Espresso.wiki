@@ -127,6 +127,8 @@ The result of this sequence is the **processed** water-column data.
 
 The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters.
 
+![image](https://github.com/alexschimel/Espresso/assets/8197102/3a401c85-29dc-46f5-8dd3-becb8d0e21e6)
+
 Notes: 
 * Processing options are organized into the two separate sections `Data processing` and `Water-column Gridding` and you can check/uncheck the box at the top of either section to include/ignore that entire section when executing the processing. This gives you the options to 1) only process or re-process the original water-column data, without gridding it, or 2) only grid the currently processed data, without having to reprocess it. This flexibility allows you to:
   * Test and visualize the effect of various data processing parameters before committing to gridding the data.
@@ -135,17 +137,7 @@ Notes:
   * Grid the original data, without processing it.
 * You can get help about any processing option or parameter by hovering the mouse pointer over the desired option text or parameter field.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/3a401c85-29dc-46f5-8dd3-becb8d0e21e6)
-
-## 6.1. About processing
-
-As detailed in the options below
-
-
-
-
-
-## 6.2. `Data processing` options and parameters
+## 6.1. `Data processing` options and parameters
 
 This section contains all data processing options and parameters, **except** vertical echo-integration. Mostly, this is the place to adjust the water-column data level and mask unwanted parts of the data.
 
@@ -243,7 +235,7 @@ Notes:
 * The "Slant Range Signal Normalization" algorithm is described in [this research article](https://doi.org/10.3390/rs12091371).
 * This filter can modify significantly the dB level. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
-## 6.3. `Water-column Gridding` options and parameters
+## 6.2. `Water-column Gridding` options and parameters
 
 This section contains the options and parameters for water-column data gridding, that is, vertical echo-integration.
 
