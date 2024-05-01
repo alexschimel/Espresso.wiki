@@ -279,14 +279,14 @@ Notes:
 ---
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/dd9e5145-2db3-4370-83e6-7b6e8c7ad251)  defines the vertical reference of the water-column grid(s): `Sonar`, or `Bottom`. 
-* **Sonar-referenced** gridding considers the data's vertical position as "depth below sonar". Use this option if you are concerned with gridding the data based on their depth, irrespective of their position relative to the bottom.   
-* **Bottom-referenced** gridding considers the data's vertical position as "height above bottom". Use this option if you are concerned with gridding the data based on their height above the bottom, irrespective of their depth.
+* **Sonar-referenced** gridding considers the data's vertical position as "depth below sonar". Use this option if you intend to parameterize the gridding based on the depth of the data, while ignoring its position relative to the bottom.
+* **Bottom-referenced** gridding considers the data's vertical position as "height above bottom". Use this option if you intend to parameterize the gridding based on the data's height above the bottom, while ignoring its depth.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/400ce03e-708c-44b2-ba3d-be16220322d6)
 
 Notes: 
 * Bottom-referenced gridding takes longer than Sonar-referenced gridding (because the software needs to calculate each sample's height above the bottom).
-* If you want to consider the totality of the water-column data in the gridding (minus what was already masked), then the values in a Bottom-reference grid and a Sonar-referenced grid will be same. So use Sonar-referenced gridding since it's faster.
+* If you do not intend to parameterize the gridding based on its vertical location (that is, you want to do a 2D grid for the totality of the water-column data that remains after masking), then the output grid will be the same whether you call for a Sonar-reference gridding or a Bottom-reference gridding. In that case, use Sonar-referenced gridding since it's faster.
 
 ---
 
