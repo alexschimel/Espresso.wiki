@@ -114,14 +114,14 @@ The `Data processing` tab allows processing and gridding the water-column data i
 
 _Data Processing_ and _Water-column Gridding_ are distinct processing steps:
 
-* Starting from the **original** water-column data, _Data Processing_ is a sequence of processing steps to prepare the data before gridding:
+1. Starting from the **original** water-column data, _Data Processing_ is a sequence of processing steps to prepare the data before gridding:
   1. **Masking**: Removing water-column data from further processing.
   2. **Radiometric correction**: Adjusting the water-column data level.
   3. **Sidelobe artefacts filtering**: Filtering the water-column data level to attenuate noise and artefacts.
 
 The result of this sequence is the **processed** water-column data.
 
-* Starting from the **processed** water-column data, _Water-column Gridding_ is a single processing step to select parts of the data and average it into one or several grids.
+2. Starting from the **processed** water-column data, _Water-column Gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7ad50a6d-3325-4d5a-a483-ec0c3e7a9ea5)
 
