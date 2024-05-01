@@ -233,7 +233,7 @@ In summary:
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/0f19ea45-8911-45e9-b9bb-58b337e194b0)
 
 Notes:
-* This is useful as the minimum slant range is the range at which the noisiest part of the water-column data starts.
+* This is useful as the minimum slant range is the range at which the noisiest part of the water-column data usually starts. So you may want to use this as an alternative to the sidelobe artefacts filtering.
 
 ### 6.1.4 Radiometric correction
 
