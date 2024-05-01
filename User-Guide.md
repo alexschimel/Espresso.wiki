@@ -139,11 +139,17 @@ Notes:
 
 ## 6.1. `Data processing` options and parameters
 
-This section contains all data processing options and parameters, **except** vertical echo-integration. Mostly, this is the place to adjust the water-column data level and mask unwanted parts of the data.
+This section contains the data processing options and parameters to prepare the data before it is to be gridded. In sequence, the water-column data can be 1) masked, then 2) radiometrically corrected, and finally 3) filtered.
+
+![image](https://github.com/alexschimel/Espresso/assets/8197102/fcdb6669-6252-4092-9eb4-c4fd45bd7359)
 
 For any of those options to apply, the box at the top of this section must be checked.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8fb75f66-784b-4ce4-beb5-fe650126eeed)
+
+There are also two additional processing options that can be applied from here:
+* Bottom detection filtering 
+* Bathymetry and backscatter data gridding.
 
 ---
 
