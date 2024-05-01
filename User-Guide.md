@@ -124,17 +124,18 @@ The result of this sequence is the **processed** water-column data.
 
 2. Starting from the **processed** water-column data, _Water-column Gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/7ad50a6d-3325-4d5a-a483-ec0c3e7a9ea5)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/2bda6fd8-4459-4736-a5da-773753952823)
 
-The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters.
+The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters on all lines currently loaded and displayed.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3a401c85-29dc-46f5-8dd3-becb8d0e21e6)
 
 Notes: 
-* Processing options are organized into the two separate sections `Data processing` and `Water-column Gridding` and you can check/uncheck the box at the top of either section to include/ignore that entire section when executing the processing. This gives you the options to 1) only process or re-process the original water-column data, without gridding it, or 2) only grid the currently processed data, without having to reprocess it. This flexibility allows you to:
-  * Test and visualize the effect of various data processing parameters, before committing to gridding the data.
-  * Run gridding immediately if you have applied a suitable processing, without having to re-process the data.
-  * Test and visualize the effect of various data gridding parameters on the same processed data.
+* Processing options are organized into the two separate sections `Data processing` and `Water-column Gridding`. You need to check/uncheck the box at the top of either section to include/ignore that entire section when executing the processing. As a result, you have the additional options to:
+
+  1. Only process (or re-process) the original water-column data, without gridding it (to test and visualize the effect of various data processing parameters, before committing to gridding the data) , or 
+  2. Only grid the currently processed data, without reprocessing it beforehand (to test and visualize the effect of various data gridding parameters, once you have obtained a suitable processed dataset).
+
 * You can get help about any processing option or parameter by hovering the mouse pointer over the desired option text or parameter field.
 
 ## 6.1. `Data processing` options and parameters
