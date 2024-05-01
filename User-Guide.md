@@ -204,11 +204,21 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/836db53f-96dd-4471-84ab-57f556044b43)  will remove "bad pings", that is, pings with a percentage of invalid soundings in excess of the specified percentage (Min: `0`. Max: `100`). Set to `100` to ignore this processing option.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/836db53f-96dd-4471-84ab-57f556044b43)  will remove pings with a percentage of "invalid" soundings in excess of the specified percentage (Min: `0`. Max: `100`).
 
-Notes:
+The raw data includes information for every bottom detection to indicate if that detection was "valid" or "invalid". "Invalid" bottom detections are usually when the bottom-detector algorithm failed, or produced a low quality result. This usually occurs with bad quality data (e.g. too much noise) and typically affect the beams at sectors' edges. 
+
+This parameter is the percentage of "invalid" bottom detections in a ping at which point the ping is considered "bad" and is removed from the data. For example, if your data have 256 beams per pings:
+* A value of `5` means that any ping with at least 13 "invalid" bottom detects (256*5% = 12.8) will be considered bad and be filtered out.
+* A value of `50` means that any ping with at least 129 "invalid" bottom detects (256*50% = 128)  will be considered bad and be filtered out.
+* A value of `95` means that any ping with at least 244 "invalid" bottom detects (256*95% = 243.2)  will be considered bad and be filtered out.
+* A value of `100` means that only pings where all 256 beams are "invalid" bottom detects will be considered bad and be filtered out.
+
+The typical use of this parameter is to just leave the default `100` value unless you can see that the gridded data is occasionally bad. If so, then decrease this parameter, re-grid, and check if the bad pings have been successfully ignored in the gridding. Continue decreasing this value until you are happy you have cleared out the bad data. Note that it is frequent for outer beams to have a few invalid soundings without it affecting the data overall, so you if you set a value too low, you could run the risk of removing perfectly acceptable pings.
+
+In summary:
 * Set a high value (closer to `100`) for a **light** filtering that only removes the worst pings with a large proportion of invalid soundings.
-* Set a low value (closer to `0`) for an **aggressive** filtering that removes pings with even just a small proportion of invalid soundings. Note that it is frequent for outer beams to have some invalid soundings, so you if you set a value too low, you could run the risk of removing all pings. 
+* Set a low value (closer to `0`) for an **aggressive** filtering that removes pings with even just a small proportion of invalid soundings.
 
 ---
 
