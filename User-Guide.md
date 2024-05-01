@@ -123,7 +123,7 @@ The result of this sequence is the **processed** water-column data.
 
 2. Starting from the **processed** water-column data, _water-column gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/6c62997d-7244-4da2-b77b-337e1a1cf696)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/a7c1d639-e81e-4a40-8900-4651e60f05bf)
 
 The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters.
 
@@ -131,10 +131,9 @@ The parameters for this 2-step processing sequence are defined in the `Data proc
 
 Notes: 
 * Processing options are organized into the two separate sections `Data processing` and `Water-column Gridding` and you can check/uncheck the box at the top of either section to include/ignore that entire section when executing the processing. This gives you the options to 1) only process or re-process the original water-column data, without gridding it, or 2) only grid the currently processed data, without having to reprocess it. This flexibility allows you to:
-  * Test and visualize the effect of various data processing parameters before committing to gridding the data.
-  * Run gridding once you are happy with the processing, without having to reprocess the data.
+  * Test and visualize the effect of various data processing parameters, before committing to gridding the data.
+  * Run gridding immediately if you have applied a suitable processing, without having to re-process the data.
   * Test and visualize the effect of various data gridding parameters on the same processed data.
-  * Grid the original data, without processing it.
 * You can get help about any processing option or parameter by hovering the mouse pointer over the desired option text or parameter field.
 
 ## 6.1. `Data processing` options and parameters
@@ -158,7 +157,7 @@ There are also two additional processing options that can be applied from here:
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/bd9ed15a-56db-488c-b1eb-9714000fa94e)
 
 Notes:
-* It is useful to have a smooth bottom detect before masking or gridding data relative to the bottom detect. 
+* It is recommended to smooth the bottom detect with this option, before masking or gridding data relative to the bottom detect. 
 * The current bottom filtering algorithm is a 7x7 median filter operating in pings and beams. For the bottom detect in beam B of ping P, it takes the median value of the 49 bottom detects in the 7 beams B-3 to B+3, in the 7 pings P-3 to P+3.
 
 ---
@@ -245,7 +244,7 @@ Notes:
 
 This section contains the data processing options and parameters to grid the water-column data (i.e. vertical echo-integration).
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/cb83a62b-ec9c-4996-a88e-da9f945e920d)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/6691e0e2-718f-4d3e-b3a9-fda1949703d2)
 
 You can grid the water-column data with the options and parameters set in this section. Make sure the box at the top of this section is checked for this processing step to run when clicking the `Process lines` button.
 
@@ -267,7 +266,7 @@ Notes:
 * **Sonar-referenced** gridding considers the data's vertical position in reference to the water surface (actually, the sonar's depth). Use this option if you are concerned with gridding the data based on their depth, irrespective of their distance to the bottom.   
 * **Bottom-referenced** gridding considers the data's vertical position in reference to the detected bottom. Use this option if you are concerned with gridding the data based on their heihgt above the bottom, irrespective of their depth.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/a5eeef54-9387-4183-a58c-8389d5142b42)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/400ce03e-708c-44b2-ba3d-be16220322d6)
 
 Notes: 
 * Bottom-referenced gridding takes longer than Sonar-referenced gridding (because the software needs to calculate each sample's height above the bottom).
@@ -307,7 +306,7 @@ For example :
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3caa6fe0-475a-450c-b102-9506858821d5)  will create sonar-referenced grids for each 1m interval in depth below sonar (that is, 0–1m, 1–2m, 2–3m, and so on until the deepest data has been reached).
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/cfdc76a8-caff-4143-8f72-be2d2a258d9c)  will create bottom-referenced grids for each 5m interval in height above bottom (that is, 0–5m, 5–10m, 10–15m, and so on until the highest data has been reached).
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/8d2fa488-6302-4ec0-95e4-f5ba829d7b7c)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cc87ef86-ddba-4f0d-b97b-ebc9e712444d)
 
 # 7. `Display` tab
 
