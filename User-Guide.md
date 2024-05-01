@@ -110,18 +110,18 @@ You can highlight one or several lines with the mouse's left-click, then righ-cl
 
 # 6. `Data processing` tab
 
-The `Data processing` tab allows processing and gridding the water-column data for the lines currently loaded and displayed.
+The `Data processing` tab allows processing and gridding the water-column data in the lines currently loaded and displayed.
 
-_Data Processing_ and _Water-column Gridding_ are distinct processing steps in Espresso:
+_Data Processing_ and _Water-column Gridding_ are distinct processing steps:
 
-1. Starting from the **original** water-column data, _data processing_ is a sequence of processing steps to prepare the data before it is gridded:
-  * **Masking**: Removing water-column data from further processing.
-  * **Radiometric correction**: Adjusting the water-column data level.
-  * **Sidelobe artefacts filtering**: Filtering the water-column data level to attenuate noise and artefacts.
+* Starting from the **original** water-column data, _Data Processing_ is a sequence of processing steps to prepare the data before gridding:
+  1. **Masking**: Removing water-column data from further processing.
+  2. **Radiometric correction**: Adjusting the water-column data level.
+  3. **Sidelobe artefacts filtering**: Filtering the water-column data level to attenuate noise and artefacts.
 
 The result of this sequence is the **processed** water-column data.
 
-2. Starting from the **processed** water-column data, _water-column gridding_ is a single processing step to select parts of the data and average it into one or several grids.
+* Starting from the **processed** water-column data, _Water-column Gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/7ad50a6d-3325-4d5a-a483-ec0c3e7a9ea5)
 
