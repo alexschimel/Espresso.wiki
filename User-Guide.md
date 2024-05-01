@@ -112,7 +112,7 @@ You can highlight one or several lines with the mouse's left-click, then righ-cl
 
 The `Data processing` tab allows processing and gridding the water-column data for the lines currently loaded and displayed.
 
-_Data processing_ and _water-column gridding_ are distinct processing steps in Espresso:
+_Data Processing_ and _Water-column Gridding_ are distinct processing steps in Espresso:
 
 1. Starting from the **original** water-column data, _data processing_ is a sequence of processing steps to prepare the data before it is gridded:
   * **Masking**: Removing water-column data from further processing.
@@ -123,7 +123,7 @@ The result of this sequence is the **processed** water-column data.
 
 2. Starting from the **processed** water-column data, _water-column gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/e4328861-2dc0-4efe-afd7-a9950e23ccbd)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/7ad50a6d-3325-4d5a-a483-ec0c3e7a9ea5)
 
 The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters.
 
