@@ -274,7 +274,7 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation by a factor of `N` means taking 1 every `N` values.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation by a factor of `N` means we're conserving only 1 value every `N` values, and discarding the others. This is used to speed up processing.
 
 Use `1` and `1` for the gridding to consider all data available. 
 
