@@ -263,8 +263,8 @@ Notes:
 ---
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/dd9e5145-2db3-4370-83e6-7b6e8c7ad251)  defines the vertical reference of the water-column grid(s): `Sonar`, or `Bottom`. 
-* **Sonar-referenced** gridding considers the data's vertical position in reference to the water surface (actually, the sonar's depth). Use this option if you are concerned with gridding the data based on their depth, irrespective of their distance to the bottom.   
-* **Bottom-referenced** gridding considers the data's vertical position in reference to the detected bottom. Use this option if you are concerned with gridding the data based on their height above the bottom, irrespective of their depth.
+* **Sonar-referenced** gridding considers the data's vertical position as "depth below sonar". Use this option if you are concerned with gridding the data based on their depth, irrespective of their position relative to the bottom.   
+* **Bottom-referenced** gridding considers the data's vertical position as "height above bottom". Use this option if you are concerned with gridding the data based on their height above the bottom, irrespective of their depth.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/400ce03e-708c-44b2-ba3d-be16220322d6)
 
