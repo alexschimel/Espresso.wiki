@@ -257,7 +257,7 @@ The options for gridding are the following.
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/6b2af040-7ccd-4dff-bb2e-a18f043fc683)  defines the horizontal resolution (that is, in Easting and Northing) of the water-column grid(s) in meters (Min: `0.1`. Max: `100`).
 
 Notes:
-* The finer the resolution, the longer the processing.
+* The finer the resolution, the longer the processing takes.
 * The finer the resolution, the more holes in the resulting grid(s).
 
 ---
@@ -274,7 +274,7 @@ Notes:
 
 ---
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation means taking 1 every N values.
+![image](https://github.com/alexschimel/Espresso/assets/8197102/cc054e7c-fe94-4f96-9ea9-b3ed991af3e6)  defines the decimation factors in samples (first field) and beams (second field) to reduce the quantity of data considered in the gridding. Decimation by a factor of `N` means taking 1 every `N` values.
 
 Use `1` and `1` for the gridding to consider all data available. 
 
