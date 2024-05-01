@@ -123,7 +123,7 @@ The result of this sequence is the **processed** water-column data.
 
 2. Starting from the **processed** water-column data, _water-column gridding_ is a single processing step to select parts of the data and average it into one or several grids.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/a7c1d639-e81e-4a40-8900-4651e60f05bf)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/e4328861-2dc0-4efe-afd7-a9950e23ccbd)
 
 The parameters for this 2-step processing sequence are defined in the `Data processing` tab. Just select the desired processing options and set the processing parameters, then press the `Process lines` button to execute the desired processing with the desired parameters.
 
@@ -316,7 +316,7 @@ For example :
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/3caa6fe0-475a-450c-b102-9506858821d5)  will create sonar-referenced grids for each 1m interval in depth below sonar (that is, 0–1m, 1–2m, 2–3m, and so on until the deepest data has been reached).
 * ![image](https://github.com/alexschimel/Espresso/assets/8197102/13a408cb-b126-477d-b817-c012b60691bc) and ![image](https://github.com/alexschimel/Espresso/assets/8197102/cfdc76a8-caff-4143-8f72-be2d2a258d9c)  will create bottom-referenced grids for each 5m interval in height above bottom (that is, 0–5m, 5–10m, 10–15m, and so on until the highest data has been reached).
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/d527492b-8eec-4403-8b58-c42cb557db74)
+![image](https://github.com/alexschimel/Espresso/assets/8197102/40f609a1-99f9-4e53-9142-704021beec76)
 
 # 7. `Display` tab
 
