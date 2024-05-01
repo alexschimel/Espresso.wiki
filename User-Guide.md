@@ -237,7 +237,7 @@ Notes:
 
 ### 6.1.4 Radiometric correction
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS).
+![image](https://github.com/alexschimel/Espresso/assets/8197102/4d546a03-6d84-42be-b53a-9289b0e3aafd)  will apply radiometric corrections to the dB level. Set the desired output to volume backscattering (Sv), surface backscattering (Sa), or Target Strength (TS). See [Maclennan et al. 2002](https://doi.org/10.1006/jmsc.2001.1158) for definitions of these acoustic properties. 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fc9f28e7-2afb-462f-9057-aa3812c35253)
 
