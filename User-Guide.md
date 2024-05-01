@@ -249,8 +249,6 @@ You can grid (i.e. vertically echo-integrate) the processed water-column data wi
 
 The options for gridding are the following.
 
-![image](https://github.com/alexschimel/Espresso/assets/8197102/d2bd3ff8-66b1-4395-8c14-8b2d02795101)
-
 ---
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/6b2af040-7ccd-4dff-bb2e-a18f043fc683)  defines the horizontal resolution (that is, in Easting and Northing) of the water-column grid(s) in meters (Min: `0.1`. Max: `100`).
