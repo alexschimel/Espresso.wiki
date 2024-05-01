@@ -146,7 +146,7 @@ This section contains the data processing options and parameters to prepare the 
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/fcdb6669-6252-4092-9eb4-c4fd45bd7359)
 
-For a processing step to be applied, click the corresponding checkbox and inform the parameter(s), if any. Remember that `Data Processing` checkbox at the top of this section must also be checked for this part of the processing to be included.
+For a processing step to be applied, click the corresponding checkbox and inform the parameter(s), if any. Remember that the `Data Processing` checkbox at the top of this section must also be checked for this part of the processing to be included.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8fb75f66-784b-4ce4-beb5-fe650126eeed)
 
@@ -262,7 +262,7 @@ This section contains the data processing options and parameters to grid the wat
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/44c4c1ae-ddf8-4dbd-ad38-e77490f947de)
 
-You can grid the water-column data with the options and parameters set in this section. Make sure the box at the top of this section is checked for this processing step to run when clicking the `Process lines` button.
+Inform the parameter(s) for your intended gridding. Remember that the `Water-column Gridding` checkbox at the top of this section must also be checked for this part of the processing to be included.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/2cc608ee-d010-4e91-8601-a82bea04b38f)
 
