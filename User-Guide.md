@@ -244,7 +244,7 @@ Notes:
 Notes:
 * See [Maclennan et al. 2002](https://doi.org/10.1006/jmsc.2001.1158) for definitions of these acoustic properties.
 * Radiometric corrections are implemented to the best of our knowledge, but most information necessary to retrieve the absolute levels are missing from the raw data. As a result, the levels outputted here will have a constant offset compared to a level obtained from calibration.
-* Radiometric corrections can modify significantly the dB level to the point that all data is outside the extent of the current colormaps. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
+* Radiometric corrections can modify significantly the dB level to the point that data is outside the extent of the display colour scales. To adjust the display colour scales, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
 ### 6.1.5 Sidelobe artefacts filtering
 
@@ -253,8 +253,8 @@ Notes:
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/8d72d441-a2df-43fe-9373-467412872fd0)
 
 Notes:
-* The "Slant Range Signal Normalization" algorithm is described in [this research article](https://doi.org/10.3390/rs12091371).
-* This filter can modify significantly the dB level. To adjust the colormap, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
+* The "Slant Range Signal Normalization" algorithm is described in [Schimel et al. 2020](https://doi.org/10.3390/rs12091371).
+* This filter can modify significantly the dB level to the point that data is outside the extent of the display colour scales. To adjust the display colour scales, set the desired min and max values for `Col. scale (dB)` in the `Display` tab, sections `Map` (for the data displayed in the `Map` view) and `Water Column` (for the data displayed in the `WC` view and `Stacked WC` view).
 
 ## 6.2. `Water-column Gridding` options and parameters
 
