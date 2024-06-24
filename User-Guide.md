@@ -3,9 +3,15 @@
 # 1. Introduction
 ## 1.1. Formats supported
 
-* Kongsberg .all and .wcd pairs (must be in the same folder)
-* Kongsberg .kmall and .kmwcd pairs (must be in the same folder)
-* Teledyne-Reson .s7k
+_Espresso_ supports the following **Multibeam Sonar** data formats:
+
+* Kongsberg .all and .wcd file pairs (must be in the same folder)
+* Kongsberg .kmall and .kmwcd file pairs (must be in the same folder)
+* Teledyne-Reson or Norbit .s7k files
+
+If you do not have data available, you may find some available for download at [this link](https://www.seanoe.org/data/00614/72579/), which is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
+
+Note: _Espresso_ does NOT support data from any other sonar types, such as single-beam sonar, split-beam sonar (SIMRAD ES60, EK80, etc.), or sidescan sonar (Klein, StarFish, etc.). For single-beam and split-beam sonar data, you may try the free and open-source software ESP3, available at [this link](https://sourceforge.net/projects/esp3/).
 
 ## 1.2. Memory/speed limitations
 
