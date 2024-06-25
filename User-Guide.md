@@ -278,9 +278,10 @@ The options for gridding are the following.
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/6b2af040-7ccd-4dff-bb2e-a18f043fc683)  defines the horizontal resolution (that is, in Easting and Northing) of the water-column grid(s) in meters (Min: `0.1`. Max: `100`).
 
-Notes:
-* The finer the resolution, the longer the processing takes.
-* The finer the resolution, the more holes in the resulting grid(s).
+**Important note**: Finer resolution grids will have finer details but they come at a cost: 
+* First, if the files' dimensions in Easting and Northing are large, you are effectively requesting to create a very large grid of data, and your machine may not have sufficient memory to handle this. This would typically return memory errors.  
+* Next, the large grid size means the processing can be much longer.
+* Finally, if the density of data is not sufficient for your reqested fine resolution, your grid might have a lot of holes in it.
 
 ---
 
