@@ -23,7 +23,7 @@ Loading converted files in the software takes up space in your system's live mem
 
 Conversion takes much longer than loading, so you may find it useful to just convert everything first, when you are not using the software, and then later load whichever files you want to look at.
 
-Last note: as new features are developped for _CoFFee_ and _Espresso_, the format of the converted data (`fData`) may be changed. If there is no more backward compatibility between a new version of _Espresso_ and old converted data, _Espresso_ will no longer recognize converted files as "converted" and you will need to re-convert them.
+Last note: as new features are developed for _CoFFee_ and _Espresso_, the format of the converted data (`fData`) may be changed. If there is no more backward compatibility between a new version of _Espresso_ and old converted data, _Espresso_ will no longer recognize converted files as "converted" and you will need to re-convert them.
 
 ## 1.3. User folder
 # 2. Display organization
@@ -32,8 +32,39 @@ Last note: as new features are developped for _CoFFee_ and _Espresso_, the forma
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/2e716d36-1468-420f-b9f2-29a0faa233e6)
 
 ## 2.2. Main window
+
+![image](https://github.com/user-attachments/assets/5a3047db-dd73-4533-a135-35c3a496aa02)
+
 # 3. Menu
-# 3.1. `About` menu
+
+![image](https://github.com/user-attachments/assets/c33a9942-0fa5-4b03-b44f-13d9524e3e81)
+
+# 3.1. `Tools` menu
+
+The `Tools` menu allows access to additional data processing tools that do not require an interface, such as batch processing
+
+![image](https://github.com/user-attachments/assets/bcfe29b7-c90d-4068-bdb8-5ebafbffc6ff)
+
+# 3.1.1. `Batch stacked WC export` tool
+
+The `Batch stacked WC export` tool creates and saves screenshots of stacked WC views for an entire folder of raw data. This allows generating views of the contents of a dataset outside of _Espresso_ for initial exploration.
+
+![image](https://github.com/user-attachments/assets/ab6d9437-0ad9-498e-9345-daa27acd00f0)
+
+For each compatible raw data file in the folder specified in the `Data files` tab, the `Batch stacked WC export` tool will:
+1. Convert the raw data (if necessary) and load the converted data,
+2. Process it according to the parameters set in the `Data processing` tab, 
+3. Stack the WCD according to the parameters set in the `Water Column` panel of the `Display` tab for the first block of pings,
+4. Display the stacked WCD view in a larger window, take a screenshot and save it on the drive as a png file,
+5. Repeat the process for all blocks of pings in the file
+
+Crucially, the tool uses the parameters currently set in _Espresso_, rather than allowing the user to modify them in the tool window itself. This is because you should first find suitable parameters for a dataset by looking at their effect on one file in _Espresso_. The tool window then lists the set parameters for a last check before proceeding.
+
+![image](https://github.com/user-attachments/assets/2d3af71d-2feb-4054-b089-869001219459)
+
+By default, if the files were not converted before running the tool, the tool will delete the converted files it had to produce. This is to avoid building up converted data on the hard-drive. In the tool window, check the box to override this default behavior and keep the converted files instead.
+
+# 3.2. `About` menu
 
 ![image](https://github.com/alexschimel/Espresso/assets/8197102/ac350804-857e-4419-bd34-9f1886c714e8)
 
