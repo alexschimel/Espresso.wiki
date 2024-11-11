@@ -45,9 +45,9 @@ The `Tools` menu allows access to additional data processing tools that do not r
 
 ![image](https://github.com/user-attachments/assets/bcfe29b7-c90d-4068-bdb8-5ebafbffc6ff)
 
-# 3.1.1. `Batch stacked WC export` tool
+# 3.1.1. `Batch stacked WC export` tool 
 
-The `Batch stacked WC export` tool creates and saves screenshots of stacked WC views for an entire folder of raw data. This allows generating views of the contents of a dataset outside of _Espresso_ for initial exploration.
+The `Batch stacked WC export` tool creates and saves screenshots of stacked WC views for an entire folder of raw data. This allows generating views of the contents of a dataset outside of _Espresso_ for initial exploration. [Video tutorial here](https://youtu.be/59va0ktB_g4?si=nw8PLYPgxBbItlju).
 
 ![image](https://github.com/user-attachments/assets/ab6d9437-0ad9-498e-9345-daa27acd00f0)
 
