@@ -9,14 +9,14 @@ _Espresso_ supports the following **Multibeam Sonar** data formats:
 * Kongsberg .kmall/.kmwcd format
 * Teledyne-Reson .s7k format
 
-If you do not have data available, find some available:
-* On open-data repositories. For example, a Kongsberg EM 2040C dataset acquired over an artificial patch of kelp is available at [this link](https://www.seanoe.org/data/00614/72579/). This is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
-* NGU may offer upon request a Kongsberg EM 710 dataset with gas flares. Contact shyam.chand@ngu.no for information and request.
-* Sonar manufacturers may gladly offer you to download test data.
-
 Note 1: _Espresso_ does NOT support data from any other sonar types, such as single-beam sonar, split-beam sonar (SIMRAD ES60, EK80, etc.), or sidescan sonar (Klein, StarFish, etc.). For single-beam and split-beam sonar data, you may try the free and open-source software ESP3, available at [this link](https://sourceforge.net/projects/esp3/).
 
 Note 2: Kongsberg data is recorded in an .all (or .kmall) file, with water-column datagrams usually being recorded in a corresponding .wcd (or .kmwcd) file. Ideally, provide the full pair of files. They must be in the same folder for _Espresso_ to pair them. _Espresso_ may be able to work with just the .all file (in case it also contains the WCD datagrams, otherwise it will still work to display and grid the bathymetry and maybe the backscatter data), or just with the .wcd file (in case it contains all necessary datagrams).
+
+Note 3: If you do not have data available, find some available:
+* On open-data repositories. For example, a Kongsberg EM 2040C dataset acquired over an artificial patch of kelp is available at [this link](https://www.seanoe.org/data/00614/72579/). This is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
+* NGU may offer upon request a Kongsberg EM 710 dataset with gas flares. Contact shyam.chand@ngu.no for information and request.
+* Sonar manufacturers may gladly offer you to download test data.
 
 ## 1.2. Memory/speed limitations
 
