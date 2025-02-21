@@ -9,7 +9,10 @@ _Espresso_ supports the following **Multibeam Sonar** data formats:
 * Kongsberg .kmall/.kmwcd format
 * Teledyne-Reson .s7k format
 
-If you do not have data available, you may find some available for download at [this link](https://www.seanoe.org/data/00614/72579/), which is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
+If you do not have data available, find some available:
+* On open-data repositories. For example, a Kongsberg EM 2040C dataset acquired over an artificial patch of kelp is available at [this link](https://www.seanoe.org/data/00614/72579/). This is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
+* NGU may offer upon request a Kongsberg EM 710 file with gas flares. Contact shyam.chand@ngu.no for information and request.
+* Sonar manufacturers may gladly offer you to download test data.
 
 Note 1: _Espresso_ does NOT support data from any other sonar types, such as single-beam sonar, split-beam sonar (SIMRAD ES60, EK80, etc.), or sidescan sonar (Klein, StarFish, etc.). For single-beam and split-beam sonar data, you may try the free and open-source software ESP3, available at [this link](https://sourceforge.net/projects/esp3/).
 
