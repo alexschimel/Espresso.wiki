@@ -10,6 +10,9 @@ Welcome to the _Espresso_ wiki!
 
 - For more detailed information on the software's features and limitations, check the [User Guide](https://github.com/alexschimel/Espresso/wiki/User-Guide).
 
+- For video tutorial, see [this YouTube playlist](https://www.youtube.com/playlist?list=PLWo0Tmonl7YAuzV8f2Zr39_zUw-wmLD_H)
+ (in progress).
+
 ## 2. Where do I find data?
 
 If you do not have multibeam sonar data available, here are some ideas to find some:
