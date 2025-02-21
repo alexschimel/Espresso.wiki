@@ -15,14 +15,7 @@ Note: _Espresso_ does NOT support data from any other sonar types, such as singl
 
 Kongsberg data is recorded in an .all (or .kmall) file, with water-column datagrams usually being recorded in a corresponding .wcd (or .kmwcd) file. Ideally, provide the full pair of files. They must be in the same folder for _Espresso_ to pair them. _Espresso_ may be able to work with just the .all file (in case it also contains the WCD datagrams, otherwise it will still work to display and grid the bathymetry and maybe the backscatter data), or just with the .wcd file (in case it contains all necessary datagrams).
 
-## 1.3. Public data
-
-If you do not have data available, find some available:
-* On open-data repositories. For example, a Kongsberg EM 2040C dataset acquired over an artificial patch of kelp is available at [this link](https://www.seanoe.org/data/00614/72579/). This is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
-* NGU may offer upon request a Kongsberg EM 710 dataset with gas flares. Contact shyam.chand@ngu.no for information and request.
-* Sonar manufacturers may gladly offer you to download test data.
-
-## 1.4. Memory/speed limitations
+## 1.3. Memory/speed limitations
 
 To use _Espresso_, you need to first convert the raw data files, and then load those converted files in the software.
 
@@ -34,7 +27,7 @@ Conversion takes much longer than loading, so you may find it useful to just con
 
 Last note: as new features are developed for _CoFFee_ and _Espresso_, the format of the converted data (`fData`) may be changed. If there is no more backward compatibility between a new version of _Espresso_ and old converted data, _Espresso_ will no longer recognize converted files as "converted" and you will need to re-convert them.
 
-## 1.5. User folder
+## 1.4. User folder
 
 # 2. Display organization
 ## 2.1. Console
