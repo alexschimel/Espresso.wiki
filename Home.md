@@ -1,6 +1,8 @@
 Welcome to the _Espresso_ wiki!
 
-New to _Espresso_? Check the [quick-start guide](https://github.com/alexschimel/Espresso/wiki/Quick%E2%80%90start-guide).
+For a short overview of _Espresso_'s features, see [this article published in Hydro International](https://www.hydro-international.com/content/article/espresso-open-source-software-for-the-visualization-of-multibeam-water-column-data).
+ 
+Are you new to _Espresso_? Check the [quick-start guide](https://github.com/alexschimel/Espresso/wiki/Quick%E2%80%90start-guide).
 
 For more information on features and limitations, check the [User Guide](https://github.com/alexschimel/Espresso/wiki/User-Guide).
 
