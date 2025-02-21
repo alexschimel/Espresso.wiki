@@ -18,7 +18,7 @@ Welcome to the _Espresso_ wiki!
 If you do not have multibeam sonar data available, here are some ideas to find some. Make sure to first check the User Guide for data formats supported by Espresso.
 
 * Search open science data repositories like [Zenodo](https://zenodo.org/) or [Seanoe](https://www.seanoe.org/). For example, a Kongsberg EM 2040C dataset acquired over an artificial patch of kelp is available at [this link](https://www.seanoe.org/data/00614/72579/). This is the data that was used in [this research article](https://doi.org/10.3390/rs12091371).
-* NGU may offer upon request a Kongsberg EM 710 dataset with gas flares. Contact shyam.chand@ngu.no for information and request.
+* NGU may offer upon request the [FOSAE-2015-BH03 Kongsberg EM 710 dataset](https://www.ngu.no/upload/Publikasjoner/Rapporter/2021/2021_038.pdf), which contains gas flares. Contact shyam.chand@ngu.no for information and request.
 * Sonar manufacturers may gladly offer you to download test data.
 
 If you have data publicly available and want to make it known on this page, please contact the authors.
